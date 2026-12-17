@@ -1,0 +1,18 @@
+{
+  "wordpress": "7.2",
+  "php": "8.4.28",
+  "environment": "WordPress Playground SQLite/WASM",
+  "plugins_active": 10,
+  "administration": {
+    "passed": 62,
+    "failed": 0,
+    "plugin_php_warnings": 0
+  },
+  "front_end": {
+    "passed": 19,
+    "failed": 0,
+    "plugin_php_warnings": 0
+  },
+  "total_passed": 81,
+  "published": false
+}

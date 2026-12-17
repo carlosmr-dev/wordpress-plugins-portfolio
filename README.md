@@ -53,3 +53,7 @@ GitHub se utilizará para desarrollo. Las versiones de WordPress.org se publicar
 ## Publicación completada
 
 17/12/2026: nueve Plugin Check sin errores y nueve versiones nuevas verificadas en sus fichas de WordPress.org. [Ejecución correcta](https://github.com/neothegod1996/wordpress-plugins-portfolio/actions/runs/50087743851). Detalles en [PUBLICACION.md](maintenance/PUBLICACION.md).
+
+## Nuevos plugins en desarrollo
+
+[Diez borradores independientes con código, traducciones y pruebas](new-plugins/README.md). Todavía no se han enviado a WordPress.org.

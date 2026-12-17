@@ -1,0 +1,9 @@
+{
+  "plugins": 10,
+  "individual_zips": 10,
+  "packaged_files": 72,
+  "unique_global_functions": 39,
+  "catalogs": 20,
+  "source_hashes_verified": true,
+  "zip_bytes_match_source": true
+}

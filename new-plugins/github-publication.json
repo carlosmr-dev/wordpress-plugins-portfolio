@@ -1,0 +1,82 @@
+[
+  {
+    "slug": "show-post-id",
+    "github_url": "https://github.com/neothegod1996/show-post-id",
+    "commit": "d4b57a2502f287c2f0ba7e6ab077c932088ea9af",
+    "uploaded": true,
+    "clean": true,
+    "remote": "https://github.com/neothegod1996/show-post-id.git"
+  },
+  {
+    "slug": "show-page-template",
+    "github_url": "https://github.com/neothegod1996/show-page-template",
+    "commit": "043eac71249937d81905cdd7a06eefc8d0ea0bf1",
+    "uploaded": true,
+    "clean": true,
+    "remote": "https://github.com/neothegod1996/show-page-template.git"
+  },
+  {
+    "slug": "show-last-editor",
+    "github_url": "https://github.com/neothegod1996/show-last-editor",
+    "commit": "9937e67f4cc887a13b71eafc3d369d5c143d5ebf",
+    "uploaded": true,
+    "clean": true,
+    "remote": "https://github.com/neothegod1996/show-last-editor.git"
+  },
+  {
+    "slug": "show-last-modified-date",
+    "github_url": "https://github.com/neothegod1996/show-last-modified-date",
+    "commit": "00f742b1770e8e399bc238a79627aa0cbc810f72",
+    "uploaded": true,
+    "clean": true,
+    "remote": "https://github.com/neothegod1996/show-last-modified-date.git"
+  },
+  {
+    "slug": "show-media-file-size",
+    "github_url": "https://github.com/neothegod1996/show-media-file-size",
+    "commit": "f97cd656eb35eb9a68bf1f3a1f588b6f1de454fa",
+    "uploaded": true,
+    "clean": true,
+    "remote": "https://github.com/neothegod1996/show-media-file-size.git"
+  },
+  {
+    "slug": "disable-self-pingbacks",
+    "github_url": "https://github.com/neothegod1996/disable-self-pingbacks",
+    "commit": "60cfc5ca0e67b0071e763a0b24154cd29274d5fe",
+    "uploaded": true,
+    "clean": true,
+    "remote": "https://github.com/neothegod1996/disable-self-pingbacks.git"
+  },
+  {
+    "slug": "disable-comment-autolinks",
+    "github_url": "https://github.com/neothegod1996/disable-comment-autolinks",
+    "commit": "06315a077ef6ce95c58721674eff27f31f7bdaae",
+    "uploaded": true,
+    "clean": true,
+    "remote": "https://github.com/neothegod1996/disable-comment-autolinks.git"
+  },
+  {
+    "slug": "remove-comment-author-links",
+    "github_url": "https://github.com/neothegod1996/remove-comment-author-links",
+    "commit": "b381b3ee68d834001dbfe1580effae1a06d00f4b",
+    "uploaded": true,
+    "clean": true,
+    "remote": "https://github.com/neothegod1996/remove-comment-author-links.git"
+  },
+  {
+    "slug": "limit-image-upload-dimensions",
+    "github_url": "https://github.com/neothegod1996/limit-image-upload-dimensions",
+    "commit": "5a25fdb9e9860493b3fde199aac9002aa1f147d3",
+    "uploaded": true,
+    "clean": true,
+    "remote": "https://github.com/neothegod1996/limit-image-upload-dimensions.git"
+  },
+  {
+    "slug": "hide-admin-bar-by-role",
+    "github_url": "https://github.com/neothegod1996/hide-admin-bar-by-role",
+    "commit": "a2004cbabd83f667873f6629aaf0535bbe607e29",
+    "uploaded": true,
+    "clean": true,
+    "remote": "https://github.com/neothegod1996/hide-admin-bar-by-role.git"
+  }
+]
