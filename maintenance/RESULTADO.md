@@ -1,6 +1,8 @@
 # Correcciones de mantenimiento — 17 diciembre 2026
 
-Preparadas **nueve versiones candidatas** en la rama `fix/maintenance-2026-12` de cada repositorio. Los originales y sus ZIP se conservan. Los paquetes limpios están en `maintenance/packages` de la carpeta local del catálogo y sus hashes en [candidate-validation.json](candidate-validation.json).
+**Actualización:** las nueve versiones se han publicado el 17/12/2026. Plugin Check superado sin errores en los nueve paquetes y versiones verificadas en las fichas del directorio. Ver [registro de publicación](PUBLICACION.md).
+
+Preparadas originalmente **nueve versiones candidatas** en la rama `fix/maintenance-2026-12` de cada repositorio. Los originales y sus ZIP se conservan. Los paquetes limpios están en `maintenance/packages` de la carpeta local del catálogo y sus hashes en [candidate-validation.json](candidate-validation.json).
 
 ## Cambios realizados
 
@@ -47,6 +49,6 @@ Comprobaciones locales adicionales: hashes de los nueve ZIP originales intactos;
 
 ## Límites y publicación
 
-Estos cambios están preparados para revisión y publicación posterior. No se han subido versiones a WordPress.org ni se han configurado credenciales SVN. Quedan Plugin Check, PHPCS, revisión visual de los ajustes y medición de autosave en ambos editores. No se ha probado MySQL/MariaDB, multisitio, PHP anterior a 8.3 ni todas las combinaciones con plugins ajenos. El soporte declarado heredado no equivale a afirmar que se haya ejecutado toda esa matriz.
+Los cambios se han publicado en WordPress.org. Plugin Check, incluido su análisis PHPCS, se ha ejecutado en los nueve paquetes sin errores. Se corrigieron los tres comentarios de traductores detectados en el primer intento, sin cambiar la lógica. Quedan una ejecución independiente de todos los estándares PHPCS, revisión visual completa de ajustes y medición de autosave en ambos editores. No se ha probado MySQL/MariaDB, multisitio, PHP anterior a 8.3 ni todas las combinaciones con plugins ajenos. El soporte declarado heredado no equivale a afirmar que se haya ejecutado toda esa matriz.
 
 No se han añadido idiomas nuevos más allá de inglés y español en esta intervención. La auditoría original sigue disponible como registro histórico; este documento describe qué se ha corregido y qué decisión ha tomado el propietario.

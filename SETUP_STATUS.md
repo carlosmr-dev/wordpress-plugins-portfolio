@@ -39,3 +39,7 @@ La recuperación está completada y no queda ningún ZIP pendiente.
 ## Mantenimiento preparado
 
 Nueve candidatos corregidos y 208 comprobaciones funcionales superadas. Ver maintenance/RESULTADO.md. Quedan controles adicionales de publicación y despliegue en WordPress.org.
+
+## Publicación del 17/12/2026
+
+Publicadas las nueve actualizaciones por SVN y verificadas las nueve versiones nuevas en sus fichas. Plugin Check sin errores en los nueve paquetes. Registro: maintenance/PUBLICACION.md. La espera aproximada de seis horas para actualizaciones automáticas corresponde al directorio. El mantenimiento mensual sigue sin programarse.

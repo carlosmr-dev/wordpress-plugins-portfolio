@@ -44,8 +44,12 @@ No mover estas carpetas mientras GitHub Desktop las tenga registradas. Si se cam
 
 Ver [AGENTS.md](AGENTS.md), [MAINTENANCE.md](MAINTENANCE.md) y [AUDIT.md](AUDIT.md). El catálogo es ampliable: cada nuevo plugin tendrá ficha, repositorio, pruebas, documentación y responsable de mantenimiento.
 
-GitHub se utilizará para desarrollo. Las versiones de WordPress.org se publicarán mediante SVN después de validar el paquete. No se han configurado credenciales SVN ni publicación automática.
+GitHub se utilizará para desarrollo. Las versiones de WordPress.org se publicarán mediante SVN después de validar el paquete. El workflow manual de publicación está configurado con una credencial SVN guardada como secreto en GitHub. No hay publicación programada.
 
 ## Correcciones preparadas
 
-[Resultado, pruebas y enlaces de comparación](maintenance/RESULTADO.md). Nueve versiones candidatas con inglés y español. Las versiones publicadas en WordPress.org siguen siendo las de la tabla inicial.
+[Resultado, pruebas y enlaces de comparación](maintenance/RESULTADO.md). Nueve versiones candidatas con inglés y español. Las nueve actualizaciones ya están publicadas en WordPress.org. La tabla inicial es histórica; las versiones actuales están en plugins.json y maintenance/publication-result.json. WordPress.org anuncia unas seis horas de espera para distribuirlas como actualizaciones automáticas.
+
+## Publicación completada
+
+17/12/2026: nueve Plugin Check sin errores y nueve versiones nuevas verificadas en sus fichas de WordPress.org. [Ejecución correcta](https://github.com/neothegod1996/wordpress-plugins-portfolio/actions/runs/50087743851). Detalles en [PUBLICACION.md](maintenance/PUBLICACION.md).

@@ -1,0 +1,75 @@
+{
+  "checked_on": "2026-12-17",
+  "workflow": "https://github.com/neothegod1996/wordpress-plugins-portfolio/actions/runs/50087743851",
+  "workflow_result": "Success",
+  "plugin_check_passed": 9,
+  "plugin_check_errors": 0,
+  "wordpress_org_versions_verified": 9,
+  "automatic_update_delay_hours_approximately": 6,
+  "download_bytes_verified": false,
+  "plugins": [
+    {
+      "slug": "change-autosave-interval",
+      "file": "change-autosave-interval.php",
+      "version": "1.0.2",
+      "commit": "29d57c86f9a28e73744d4e563bbceceb01887d59",
+      "download_url": "https://downloads.wordpress.org/plugin/change-autosave-interval.1.0.2.zip"
+    },
+    {
+      "slug": "change-wp-empty-trash-time",
+      "file": "change-wp-empty-trash-time.php",
+      "version": "1.0.5",
+      "commit": "8e61cd79b33d1115b59096fa884b9b17fa7abc63",
+      "download_url": "https://downloads.wordpress.org/plugin/change-wp-empty-trash-time.1.0.5.zip"
+    },
+    {
+      "slug": "limit-revisions",
+      "file": "limit-wordpress-revisions.php",
+      "version": "1.0.1",
+      "commit": "caa05d2e12374cad2de2d252bc3d679f3e15fb2b",
+      "download_url": "https://downloads.wordpress.org/plugin/limit-revisions.1.0.1.zip"
+    },
+    {
+      "slug": "remove-web-field-from-comments-form",
+      "file": "remove-web-field-from-comments-form.php",
+      "version": "1.0.2",
+      "commit": "79cc3bc902d9dd0afdd7efb262c947c962de34d5",
+      "download_url": "https://downloads.wordpress.org/plugin/remove-web-field-from-comments-form.1.0.2.zip"
+    },
+    {
+      "slug": "disable-trash",
+      "file": "disable-trash.php",
+      "version": "1.0.5",
+      "commit": "c865e61681a5fe809bdca23806cbaa33aa7bba66",
+      "download_url": "https://downloads.wordpress.org/plugin/disable-trash.1.0.5.zip"
+    },
+    {
+      "slug": "disable-wp-revisions",
+      "file": "disable-wp-revisions.php",
+      "version": "1.0.1",
+      "commit": "ecd99a880bd707b70f0471bce38b38afa05ca6b2",
+      "download_url": "https://downloads.wordpress.org/plugin/disable-wp-revisions.1.0.1.zip"
+    },
+    {
+      "slug": "show-user-id",
+      "file": "show-user-id.php",
+      "version": "1.0.1",
+      "commit": "25430cf781f63c39543544a76ca1867473a668df",
+      "download_url": "https://downloads.wordpress.org/plugin/show-user-id.1.0.1.zip"
+    },
+    {
+      "slug": "show-user-registration-date",
+      "file": "show-user-registration-date.php",
+      "version": "1.0.1",
+      "commit": "6d03d7c72e8bd5154a56ab2009677d6a5ab2ee6b",
+      "download_url": "https://downloads.wordpress.org/plugin/show-user-registration-date.1.0.1.zip"
+    },
+    {
+      "slug": "show-user-password",
+      "file": "show-user-password.php",
+      "version": "1.0.1",
+      "commit": "d7392b7f2a2ba0952e3a52c8b4de99def3aab36d",
+      "download_url": "https://downloads.wordpress.org/plugin/show-user-password.1.0.1.zip"
+    }
+  ]
+}
