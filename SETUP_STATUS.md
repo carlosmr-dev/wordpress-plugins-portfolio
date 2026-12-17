@@ -10,7 +10,7 @@
 - Código original preservado en commits independientes de la documentación.
 - Verificados mediante SHA-256 los 52 archivos originales extraídos de los nueve ZIP.
 - Los ZIP originales y manifest.json se conservan en la carpeta hermana originals. SOURCE_VERIFICATION.json contiene sus hashes.
-- Revisión estática preliminar de los nueve paquetes documentada en AUDIT.md.
+- Revisión estática completa de los 13 archivos PHP y catálogos, documentada en AUDIT.md y audits/2026-12-17/REVISION_COMPLETA.md.
 
 ## Repositorios
 
@@ -32,6 +32,6 @@
 
 ## Trabajo posterior
 
-Auditoría completa, correcciones, pruebas funcionales en WordPress, traducciones adicionales, portfolio web y programación del mantenimiento mensual. Ninguna versión se ha publicado o actualizado en WordPress.org durante la configuración. No existe todavía mantenimiento automático programado.
+Correcciones, pruebas funcionales en WordPress, traducciones adicionales, portfolio web y programación del mantenimiento mensual. Ninguna versión se ha publicado o actualizado en WordPress.org durante la configuración. No existe todavía mantenimiento automático programado.
 
 La recuperación está completada y no queda ningún ZIP pendiente.

@@ -34,7 +34,7 @@ No mover estas carpetas mientras GitHub Desktop las tenga registradas. Si se cam
 
 1. Recuperación completada: nueve ZIP originales y archivos extraídos verificados mediante SHA-256.
 2. Vinculación completada: nueve repositorios públicos bajo `neothegod1996` y todas las carpetas registradas en GitHub Desktop.
-3. Auditar permisos, validación, escape, compatibilidad, traducciones y comportamiento de cada plugin.
+3. Auditoría estática completa realizada: consultar AUDIT.md y el informe detallado. Pruebas funcionales y correcciones pendientes.
 4. Preparar un entorno aislado con WordPress y PHP para pruebas funcionales y de actualización.
 5. Priorizar un primer relanzamiento según utilidad, incidencias y adopción.
 6. Completar inglés y español; priorizar otros idiomas según audiencia y revisión lingüística.
@@ -45,5 +45,3 @@ No mover estas carpetas mientras GitHub Desktop las tenga registradas. Si se cam
 Ver [AGENTS.md](AGENTS.md), [MAINTENANCE.md](MAINTENANCE.md) y [AUDIT.md](AUDIT.md). El catálogo es ampliable: cada nuevo plugin tendrá ficha, repositorio, pruebas, documentación y responsable de mantenimiento.
 
 GitHub se utilizará para desarrollo. Las versiones de WordPress.org se publicarán mediante SVN después de validar el paquete. No se han configurado credenciales SVN ni publicación automática.
-
-

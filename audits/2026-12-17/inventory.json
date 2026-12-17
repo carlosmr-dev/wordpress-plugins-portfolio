@@ -1,0 +1,452 @@
+{
+  "date": "2026-12-17",
+  "method": "Static inventory, gettext parsing and byte verification. No PHP execution.",
+  "plugins": 9,
+  "original_files_verified": 52,
+  "php_files": 13,
+  "php_lines": 412,
+  "original_text_files_valid_utf8": 34,
+  "duplicate_function_names": {},
+  "inventory": [
+    {
+      "slug": "change-autosave-interval",
+      "main_file": "change-autosave-interval.php",
+      "version": "1.0.1",
+      "stable_tag": "4.3",
+      "tested_up_to": "6.1.1",
+      "requires_php": "5.2.4",
+      "text_domain": "change-autosave-interval",
+      "loaded_domains": [
+        "change-wordpress-autosave-interval"
+      ],
+      "runtime_strings": [
+        {
+          "text": "Autosave interval (in seconds)",
+          "domain": "default",
+          "line": 26
+        },
+        {
+          "text": "Keep in mind that this plugin wont work if the time is already defined elsewhere.",
+          "domain": "change-wordpress-autosave-interval",
+          "line": 42
+        }
+      ],
+      "catalogs": [
+        {
+          "file": "languages\\change-wordpress-autosave-interval-en_US.mo",
+          "language": "en_US",
+          "entries": 6,
+          "po_matches_mo": true,
+          "uses_slug_filename": false,
+          "runtime_strings_missing": [
+            "Autosave interval (in seconds)"
+          ]
+        },
+        {
+          "file": "languages\\change-wordpress-autosave-interval-es_ES.mo",
+          "language": "es_ES",
+          "entries": 6,
+          "po_matches_mo": true,
+          "uses_slug_filename": false,
+          "runtime_strings_missing": [
+            "Autosave interval (in seconds)"
+          ]
+        }
+      ],
+      "php_files": 2,
+      "original_files": 10,
+      "original_bytes_match": true,
+      "zip_sha256": "4453fd80d912a87329299cffe66b84f58a453eda852385b6f5352fb57e4f8e83",
+      "readme_tags": [
+        "autosave",
+        "auto-save",
+        "content",
+        "time"
+      ],
+      "functions": [
+        "cmr_cwasi_load_textdomain",
+        "cmr_cwasi_init",
+        "cmr_cwasi_sanitize_validate_settings",
+        "cmr_cwasi_fields_callback",
+        "cmr_cwasi_execute"
+      ],
+      "text_files_read_utf8": [
+        "change-autosave-interval.php",
+        "languages\\change-wordpress-autosave-interval-en_US.po",
+        "languages\\change-wordpress-autosave-interval-es_ES.po",
+        "languages\\change-wordpress-autosave-interval.pot",
+        "readme.txt",
+        "uninstall.php"
+      ]
+    },
+    {
+      "slug": "change-wp-empty-trash-time",
+      "main_file": "change-wp-empty-trash-time.php",
+      "version": "1.0.4",
+      "stable_tag": "4.3",
+      "tested_up_to": "6.1.1",
+      "requires_php": "5.2.4",
+      "text_domain": "change-wp-empty-trash-time",
+      "loaded_domains": [
+        "change-wp-empty-trash-time"
+      ],
+      "runtime_strings": [
+        {
+          "text": "Time to empty trash (in days)",
+          "domain": "change-wp-empty-trash-time",
+          "line": 26
+        },
+        {
+          "text": "You can use the value 0 in order to remove elements directly. Keep in mind that this plugin wont work if the time is already defined elsewhere.",
+          "domain": "change-wp-empty-trash-time",
+          "line": 42
+        }
+      ],
+      "catalogs": [
+        {
+          "file": "languages\\change-wordpress-empty-trash-time-en_US.mo",
+          "language": "en_US",
+          "entries": 7,
+          "po_matches_mo": true,
+          "uses_slug_filename": false,
+          "runtime_strings_missing": []
+        },
+        {
+          "file": "languages\\change-wordpress-empty-trash-time-es_ES.mo",
+          "language": "es_ES",
+          "entries": 7,
+          "po_matches_mo": true,
+          "uses_slug_filename": false,
+          "runtime_strings_missing": []
+        }
+      ],
+      "php_files": 2,
+      "original_files": 10,
+      "original_bytes_match": true,
+      "zip_sha256": "1d5838e07ed96b4d7164adc7675af056eee72fd8cc06c7948127b8791bea37e2",
+      "readme_tags": [
+        "trash",
+        "empty",
+        "bin",
+        "time"
+      ],
+      "functions": [
+        "cmr_cwett_load_textdomain",
+        "cmr_cwett_init",
+        "cmr_cwett_sanitize_validate_settings",
+        "cmr_cwett_fields_callback",
+        "cmr_cwett_execute"
+      ],
+      "text_files_read_utf8": [
+        "change-wp-empty-trash-time.php",
+        "languages\\change-wordpress-empty-trash-time-en_US.po",
+        "languages\\change-wordpress-empty-trash-time-es_ES.po",
+        "languages\\change-wordpress-empty-trash-time.pot",
+        "readme.txt",
+        "uninstall.php"
+      ]
+    },
+    {
+      "slug": "disable-trash",
+      "main_file": "disable-trash.php",
+      "version": "1.0.4",
+      "stable_tag": "4.3",
+      "tested_up_to": "6.1.1",
+      "requires_php": "5.2.4",
+      "text_domain": "disable-trash",
+      "loaded_domains": [],
+      "runtime_strings": [],
+      "catalogs": [],
+      "php_files": 1,
+      "original_files": 2,
+      "original_bytes_match": true,
+      "zip_sha256": "b7c76fa107214c97605549178b87caf8d427ad1f2c36288c1fd40c8aeb69f321",
+      "readme_tags": [
+        "disable",
+        "remove",
+        "trash",
+        "bin"
+      ],
+      "functions": [
+        "cmr_dtrash_execute"
+      ],
+      "text_files_read_utf8": [
+        "disable-trash.php",
+        "readme.txt"
+      ]
+    },
+    {
+      "slug": "disable-wp-revisions",
+      "main_file": "disable-wp-revisions.php",
+      "version": "1.0.0",
+      "stable_tag": "4.3",
+      "tested_up_to": "6.1.1",
+      "requires_php": "5.2.4",
+      "text_domain": "disable-wp-revisions",
+      "loaded_domains": [],
+      "runtime_strings": [],
+      "catalogs": [],
+      "php_files": 1,
+      "original_files": 2,
+      "original_bytes_match": true,
+      "zip_sha256": "68b97737ae606a90a8dbe18c116c8359f6b6f0a1710862c4bc26cd87f9cce236",
+      "readme_tags": [
+        "disable",
+        "remove",
+        "revision",
+        "revisions"
+      ],
+      "functions": [
+        "cmr_drev_execute"
+      ],
+      "text_files_read_utf8": [
+        "disable-wp-revisions.php",
+        "readme.txt"
+      ]
+    },
+    {
+      "slug": "limit-revisions",
+      "main_file": "limit-wordpress-revisions.php",
+      "version": "1.0.0",
+      "stable_tag": "4.3",
+      "tested_up_to": "6.1.1",
+      "requires_php": "5.2.4",
+      "text_domain": "limit-revisions",
+      "loaded_domains": [
+        "limit-wordpress-revisions"
+      ],
+      "runtime_strings": [
+        {
+          "text": "Limit of revisions",
+          "domain": "default",
+          "line": 26
+        },
+        {
+          "text": "Keep in mind that this plugin wont work if the number is already defined elsewhere.",
+          "domain": "limit-wordpress-revisions",
+          "line": 42
+        }
+      ],
+      "catalogs": [
+        {
+          "file": "languages\\limit-wordpress-revisions-en_US.mo",
+          "language": "en_US",
+          "entries": 6,
+          "po_matches_mo": true,
+          "uses_slug_filename": false,
+          "runtime_strings_missing": [
+            "Limit of revisions"
+          ]
+        },
+        {
+          "file": "languages\\limit-wordpress-revisions-es_ES.mo",
+          "language": "es_ES",
+          "entries": 6,
+          "po_matches_mo": true,
+          "uses_slug_filename": false,
+          "runtime_strings_missing": [
+            "Limit of revisions"
+          ]
+        }
+      ],
+      "php_files": 2,
+      "original_files": 10,
+      "original_bytes_match": true,
+      "zip_sha256": "2b5f7b4cef80cc589e3143d761f9994a108acc38e00820915906dd4cd4f2fc6e",
+      "readme_tags": [
+        "limit",
+        "content",
+        "revision",
+        "revisions"
+      ],
+      "functions": [
+        "cmr_lwr_load_textdomain",
+        "cmr_lwr_init",
+        "cmr_lwr_sanitize_validate_settings",
+        "cmr_lwr_fields_callback",
+        "cmr_lwr_execute"
+      ],
+      "text_files_read_utf8": [
+        "languages\\limit-wordpress-revisions-en_US.po",
+        "languages\\limit-wordpress-revisions-es_ES.po",
+        "languages\\limit-wordpress-revisions.pot",
+        "limit-wordpress-revisions.php",
+        "readme.txt",
+        "uninstall.php"
+      ]
+    },
+    {
+      "slug": "remove-web-field-from-comments-form",
+      "main_file": "remove-web-field-from-comments-form.php",
+      "version": "1.0.1",
+      "stable_tag": "4.3",
+      "tested_up_to": "6.1.1",
+      "requires_php": "5.2.4",
+      "text_domain": "remove-web-field-from-comments-form",
+      "loaded_domains": [
+        "remove-web-field-from-comments-form"
+      ],
+      "runtime_strings": [
+        {
+          "text": "Remove web field from comments form",
+          "domain": "remove-web-field-from-comments-form",
+          "line": 26
+        },
+        {
+          "text": "Check this checkbox to disable the web field on the comments form.",
+          "domain": "remove-web-field-from-comments-form",
+          "line": 51
+        }
+      ],
+      "catalogs": [
+        {
+          "file": "languages\\remove-web-field-from-comments-form-en_US.mo",
+          "language": "en_US",
+          "entries": 7,
+          "po_matches_mo": true,
+          "uses_slug_filename": true,
+          "runtime_strings_missing": []
+        },
+        {
+          "file": "languages\\remove-web-field-from-comments-form-es_ES.mo",
+          "language": "es_ES",
+          "entries": 7,
+          "po_matches_mo": true,
+          "uses_slug_filename": true,
+          "runtime_strings_missing": []
+        }
+      ],
+      "php_files": 2,
+      "original_files": 12,
+      "original_bytes_match": true,
+      "zip_sha256": "2f51bc8723942b0f990fd41c25f890c16dbbf2c04ce362d21c350fef68ec4392",
+      "readme_tags": [
+        "web",
+        "website",
+        "field",
+        "comment",
+        "comments",
+        "form",
+        "url",
+        "remove",
+        "hide"
+      ],
+      "functions": [
+        "cmr_rwffcf_load_textdomain",
+        "cmr_rwffcf_init",
+        "cmr_rwffcf_sanitize_validate_settings",
+        "cmr_rwffcf_fields_callback",
+        "cmr_rwffcf_execute",
+        "cmr_rwffcf_remove_url_comment_form"
+      ],
+      "text_files_read_utf8": [
+        "languages\\remove-web-field-from-comments-form-en_US.po",
+        "languages\\remove-web-field-from-comments-form-es_ES.po",
+        "languages\\remove-web-field-from-comments-form.pot",
+        "readme.txt",
+        "remove-web-field-from-comments-form.php",
+        "uninstall.php"
+      ]
+    },
+    {
+      "slug": "show-user-id",
+      "main_file": "show-user-id.php",
+      "version": "1.0.0",
+      "stable_tag": "4.3",
+      "tested_up_to": "6.1.1",
+      "requires_php": "5.2.4",
+      "text_domain": "show-user-id",
+      "loaded_domains": [],
+      "runtime_strings": [],
+      "catalogs": [],
+      "php_files": 1,
+      "original_files": 2,
+      "original_bytes_match": true,
+      "zip_sha256": "745887956d1fb341ad1e866afc140ad6c82e2c3a1abbc5ae77f8b76161884111",
+      "readme_tags": [
+        "show",
+        "display",
+        "user",
+        "id",
+        "field"
+      ],
+      "functions": [
+        "cmr_suid_execute",
+        "cmr_suid_add_uid_col",
+        "cmr_suid_show_uid_col_data"
+      ],
+      "text_files_read_utf8": [
+        "readme.txt",
+        "show-user-id.php"
+      ]
+    },
+    {
+      "slug": "show-user-password",
+      "main_file": "show-user-password.php",
+      "version": "1.0.0",
+      "stable_tag": "4.3",
+      "tested_up_to": "6.1.1",
+      "requires_php": "5.2.4",
+      "text_domain": "show-user-password",
+      "loaded_domains": [],
+      "runtime_strings": [],
+      "catalogs": [],
+      "php_files": 1,
+      "original_files": 2,
+      "original_bytes_match": true,
+      "zip_sha256": "12828a9e7bfecc251bc7fc5350d797ba9f23a9bf9643a43ea78e71616ec11e09",
+      "readme_tags": [
+        "show",
+        "display",
+        "user",
+        "password",
+        "field",
+        "md5"
+      ],
+      "functions": [
+        "cmr_supwd_execute",
+        "cmr_supwd_add_upwd_col",
+        "cmr_supwd_show_upwd_col_data"
+      ],
+      "text_files_read_utf8": [
+        "readme.txt",
+        "show-user-password.php"
+      ]
+    },
+    {
+      "slug": "show-user-registration-date",
+      "main_file": "show-user-registration-date.php",
+      "version": "1.0.0",
+      "stable_tag": "4.3",
+      "tested_up_to": "6.1.1",
+      "requires_php": "5.2.4",
+      "text_domain": "show-user-registration-date",
+      "loaded_domains": [],
+      "runtime_strings": [],
+      "catalogs": [],
+      "php_files": 1,
+      "original_files": 2,
+      "original_bytes_match": true,
+      "zip_sha256": "0753922f8da3670b7138d2d08adbf9f4c9961d9e1bbec26b5f29104b5fbd3655",
+      "readme_tags": [
+        "show",
+        "display",
+        "user",
+        "registered",
+        "registration",
+        "date",
+        "time",
+        "datetime"
+      ],
+      "functions": [
+        "cmr_suregd_execute",
+        "cmr_suregd_add_upwd_col",
+        "cmr_suregd_show_upwd_col_data"
+      ],
+      "text_files_read_utf8": [
+        "readme.txt",
+        "show-user-registration-date.php"
+      ]
+    }
+  ]
+}
