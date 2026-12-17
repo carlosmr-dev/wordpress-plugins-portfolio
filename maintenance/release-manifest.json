@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "change-autosave-interval",
+    "file": "change-autosave-interval.php",
+    "version": "1.0.2",
+    "commit": "a401d10b2ca473b082844e1bcefa72b854baf43e"
+  },
+  {
+    "slug": "change-wp-empty-trash-time",
+    "file": "change-wp-empty-trash-time.php",
+    "version": "1.0.5",
+    "commit": "a3069707423f3bb571780be07a283fbd8475ff43"
+  },
+  {
+    "slug": "limit-revisions",
+    "file": "limit-wordpress-revisions.php",
+    "version": "1.0.1",
+    "commit": "be07fc1aca7dcb9acb24244abba68891ea6df2b7"
+  },
+  {
+    "slug": "remove-web-field-from-comments-form",
+    "file": "remove-web-field-from-comments-form.php",
+    "version": "1.0.2",
+    "commit": "79cc3bc902d9dd0afdd7efb262c947c962de34d5"
+  },
+  {
+    "slug": "disable-trash",
+    "file": "disable-trash.php",
+    "version": "1.0.5",
+    "commit": "c865e61681a5fe809bdca23806cbaa33aa7bba66"
+  },
+  {
+    "slug": "disable-wp-revisions",
+    "file": "disable-wp-revisions.php",
+    "version": "1.0.1",
+    "commit": "ecd99a880bd707b70f0471bce38b38afa05ca6b2"
+  },
+  {
+    "slug": "show-user-id",
+    "file": "show-user-id.php",
+    "version": "1.0.1",
+    "commit": "25430cf781f63c39543544a76ca1867473a668df"
+  },
+  {
+    "slug": "show-user-registration-date",
+    "file": "show-user-registration-date.php",
+    "version": "1.0.1",
+    "commit": "6d03d7c72e8bd5154a56ab2009677d6a5ab2ee6b"
+  },
+  {
+    "slug": "show-user-password",
+    "file": "show-user-password.php",
+    "version": "1.0.1",
+    "commit": "d7392b7f2a2ba0952e3a52c8b4de99def3aab36d"
+  }
+]

@@ -19,3 +19,7 @@ auth.json
 wp-config.php
 __pycache__/
 *.pyc
+
+sources/
+release-build/
+svn-release/
