@@ -16,5 +16,7 @@ La sesión web no autentica SVN. Introducir la contraseña SVN de WordPress.org 
 
 - 208 comprobaciones funcionales previas: superadas; ver RESULTADO.md.
 - Construcción local de los nueve paquetes finales: superada.
-- Plugin Check, PHP lint y simulación SVN en GitHub: pendientes de ejecutar el workflow.
+- Primera ejecución GitHub #1: construcción y PHP lint superados. Plugin Check detectó tres errores de comentarios de traductores en Autosave, Empty Trash y Limit Revisions; corregidos sin cambios de lógica. Pendiente comprobar la ejecución con esos tres commits actualizados.
+- Los avisos de nombres y slugs históricos con «WP», descripciones, finales de línea y acciones Node no se han clasificado como fallos funcionales. Los slugs existentes se conservan para mantener las actualizaciones.
+- Simulación SVN: todavía no ejecutada porque la comprobación anterior detuvo el proceso.
 - Publicación y verificación de versiones públicas: pendientes.

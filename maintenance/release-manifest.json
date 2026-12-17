@@ -3,19 +3,19 @@
     "slug": "change-autosave-interval",
     "file": "change-autosave-interval.php",
     "version": "1.0.2",
-    "commit": "a401d10b2ca473b082844e1bcefa72b854baf43e"
+    "commit": "29d57c86f9a28e73744d4e563bbceceb01887d59"
   },
   {
     "slug": "change-wp-empty-trash-time",
     "file": "change-wp-empty-trash-time.php",
     "version": "1.0.5",
-    "commit": "a3069707423f3bb571780be07a283fbd8475ff43"
+    "commit": "8e61cd79b33d1115b59096fa884b9b17fa7abc63"
   },
   {
     "slug": "limit-revisions",
     "file": "limit-wordpress-revisions.php",
     "version": "1.0.1",
-    "commit": "be07fc1aca7dcb9acb24244abba68891ea6df2b7"
+    "commit": "caa05d2e12374cad2de2d252bc3d679f3e15fb2b"
   },
   {
     "slug": "remove-web-field-from-comments-form",
