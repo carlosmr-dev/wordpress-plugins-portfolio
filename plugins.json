@@ -7,7 +7,9 @@
     "active_installs_min": 100,
     "github_url": "https://github.com/neothegod1996/change-autosave-interval",
     "version": "1.0.1",
-    "name": "Change Autosave Time"
+    "name": "Change Autosave Time",
+    "desktop_registered": true,
+    "planned_github_url": "https://github.com/neothegod1996/change-autosave-interval"
   },
   {
     "checked_on": "2026-12-17",
@@ -17,7 +19,9 @@
     "active_installs_min": 1000,
     "github_url": "https://github.com/neothegod1996/change-wp-empty-trash-time",
     "version": "1.0.4",
-    "name": "Change Empty Trash Time"
+    "name": "Change Empty Trash Time",
+    "desktop_registered": true,
+    "planned_github_url": "https://github.com/neothegod1996/change-wp-empty-trash-time"
   },
   {
     "checked_on": "2026-12-17",
@@ -27,7 +31,9 @@
     "active_installs_min": 60,
     "github_url": "https://github.com/neothegod1996/disable-trash",
     "version": "1.0.4",
-    "name": "Disable Trash"
+    "name": "Disable Trash",
+    "desktop_registered": true,
+    "planned_github_url": "https://github.com/neothegod1996/disable-trash"
   },
   {
     "checked_on": "2026-12-17",
@@ -37,7 +43,9 @@
     "active_installs_min": 300,
     "github_url": "https://github.com/neothegod1996/disable-wp-revisions",
     "version": "1.0.0",
-    "name": "Disable WP Revisions"
+    "name": "Disable WP Revisions",
+    "desktop_registered": true,
+    "planned_github_url": "https://github.com/neothegod1996/disable-wp-revisions"
   },
   {
     "checked_on": "2026-12-17",
@@ -45,9 +53,11 @@
     "source_recovered": false,
     "wordpress_url": "https://wordpress.org/plugins/limit-revisions/",
     "active_installs_min": 1000,
-    "github_url": "https://github.com/neothegod1996/limit-revisions",
+    "github_url": null,
     "version": "1.0.0",
-    "name": "Limit Revisions"
+    "name": "Limit Revisions",
+    "desktop_registered": true,
+    "planned_github_url": "https://github.com/neothegod1996/limit-revisions"
   },
   {
     "checked_on": "2026-12-17",
@@ -55,9 +65,11 @@
     "source_recovered": false,
     "wordpress_url": "https://wordpress.org/plugins/remove-web-field-from-comments-form/",
     "active_installs_min": 200,
-    "github_url": "https://github.com/neothegod1996/remove-web-field-from-comments-form",
+    "github_url": null,
     "version": "1.0.1",
-    "name": "Remove Web Field From Comments Form"
+    "name": "Remove Web Field From Comments Form",
+    "desktop_registered": true,
+    "planned_github_url": "https://github.com/neothegod1996/remove-web-field-from-comments-form"
   },
   {
     "checked_on": "2026-12-17",
@@ -65,9 +77,11 @@
     "source_recovered": false,
     "wordpress_url": "https://wordpress.org/plugins/show-user-id/",
     "active_installs_min": 700,
-    "github_url": "https://github.com/neothegod1996/show-user-id",
+    "github_url": null,
     "version": "1.0.0",
-    "name": "Show User ID"
+    "name": "Show User ID",
+    "desktop_registered": true,
+    "planned_github_url": "https://github.com/neothegod1996/show-user-id"
   },
   {
     "checked_on": "2026-12-17",
@@ -75,9 +89,11 @@
     "source_recovered": false,
     "wordpress_url": "https://wordpress.org/plugins/show-user-password/",
     "active_installs_min": 100,
-    "github_url": "https://github.com/neothegod1996/show-user-password",
+    "github_url": null,
     "version": "1.0.0",
-    "name": "Show User Password"
+    "name": "Show User Password",
+    "desktop_registered": true,
+    "planned_github_url": "https://github.com/neothegod1996/show-user-password"
   },
   {
     "checked_on": "2026-12-17",
@@ -85,8 +101,10 @@
     "source_recovered": false,
     "wordpress_url": "https://wordpress.org/plugins/show-user-registration-date/",
     "active_installs_min": 800,
-    "github_url": "https://github.com/neothegod1996/show-user-registration-date",
+    "github_url": null,
     "version": "1.0.0",
-    "name": "Show User Registration Date"
+    "name": "Show User Registration Date",
+    "desktop_registered": true,
+    "planned_github_url": "https://github.com/neothegod1996/show-user-registration-date"
   }
 ]
