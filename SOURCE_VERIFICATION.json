@@ -1,0 +1,47 @@
+[
+  {
+    "file": "change-autosave-interval.zip",
+    "bytes": 33064,
+    "sha256": "4453fd80d912a87329299cffe66b84f58a453eda852385b6f5352fb57e4f8e83"
+  },
+  {
+    "file": "change-wp-empty-trash-time.zip",
+    "bytes": 33575,
+    "sha256": "1d5838e07ed96b4d7164adc7675af056eee72fd8cc06c7948127b8791bea37e2"
+  },
+  {
+    "file": "disable-trash.zip",
+    "bytes": 1516,
+    "sha256": "b7c76fa107214c97605549178b87caf8d427ad1f2c36288c1fd40c8aeb69f321"
+  },
+  {
+    "file": "disable-wp-revisions.zip",
+    "bytes": 1603,
+    "sha256": "68b97737ae606a90a8dbe18c116c8359f6b6f0a1710862c4bc26cd87f9cce236"
+  },
+  {
+    "file": "limit-revisions.zip",
+    "bytes": 31211,
+    "sha256": "2b5f7b4cef80cc589e3143d761f9994a108acc38e00820915906dd4cd4f2fc6e"
+  },
+  {
+    "file": "remove-web-field-from-comments-form.zip",
+    "bytes": 72082,
+    "sha256": "2f51bc8723942b0f990fd41c25f890c16dbbf2c04ce362d21c350fef68ec4392"
+  },
+  {
+    "file": "show-user-id.zip",
+    "bytes": 1611,
+    "sha256": "745887956d1fb341ad1e866afc140ad6c82e2c3a1abbc5ae77f8b76161884111"
+  },
+  {
+    "file": "show-user-password.zip",
+    "bytes": 1711,
+    "sha256": "12828a9e7bfecc251bc7fc5350d797ba9f23a9bf9643a43ea78e71616ec11e09"
+  },
+  {
+    "file": "show-user-registration-date.zip",
+    "bytes": 1798,
+    "sha256": "0753922f8da3670b7138d2d08adbf9f4c9961d9e1bbec26b5f29104b5fbd3655"
+  }
+]

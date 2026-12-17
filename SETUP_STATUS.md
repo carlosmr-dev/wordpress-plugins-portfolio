@@ -2,31 +2,36 @@
 
 ## Completado
 
-- Nueve repositorios Git locales con rama main, documentación e instrucciones compartidas para ChatGPT y Claude.
-- Nueve plugins y el catálogo registrados en GitHub Desktop, conservando los repositorios anteriores de Telegram.
+- Nueve plugins recuperados de los ZIP oficiales descargados desde WordPress.org.
+- Nueve repositorios públicos vinculados y sincronizados con GitHub.
+- Las nueve carpetas y el catálogo están registrados en GitHub Desktop.
 - Cuenta GitHub utilizada: neothegod1996.
 - Catálogo público: https://github.com/neothegod1996/wordpress-plugins-portfolio
-- Cuatro repositorios públicos con el código original recuperado y documentación en commits separados:
-  - https://github.com/neothegod1996/change-autosave-interval
-  - https://github.com/neothegod1996/change-wp-empty-trash-time
-  - https://github.com/neothegod1996/disable-trash
-  - https://github.com/neothegod1996/disable-wp-revisions
-- Copias de ZIP originales y manifest.json con SHA-256 en la carpeta hermana originals.
-- Comprobación byte a byte mediante SHA-256 entre archivos originales de cada ZIP disponible y los archivos extraídos.
-- Revisión estática preliminar documentada en AUDIT.md.
+- Código original preservado en commits independientes de la documentación.
+- Verificados mediante SHA-256 los 52 archivos originales extraídos de los nueve ZIP.
+- Los ZIP originales y manifest.json se conservan en la carpeta hermana originals. SOURCE_VERIFICATION.json contiene sus hashes.
+- Revisión estática preliminar de los nueve paquetes documentada en AUDIT.md.
 
-## Pendiente por bloqueo de descarga
+## Repositorios
 
-Los siguientes repositorios locales contienen solo la estructura de desarrollo; todavía no son copias instalables ni se han publicado en GitHub:
+- https://github.com/neothegod1996/change-autosave-interval
+- https://github.com/neothegod1996/change-wp-empty-trash-time
+- https://github.com/neothegod1996/disable-trash
+- https://github.com/neothegod1996/disable-wp-revisions
+- https://github.com/neothegod1996/limit-revisions
+- https://github.com/neothegod1996/remove-web-field-from-comments-form
+- https://github.com/neothegod1996/show-user-id
+- https://github.com/neothegod1996/show-user-password
+- https://github.com/neothegod1996/show-user-registration-date
 
-1. limit-revisions
-2. remove-web-field-from-comments-form
-3. show-user-id
-4. show-user-password
-5. show-user-registration-date
+## Ubicación local
 
-Si se descargan sus ZIP en Descargas, ejecutar import-downloads.ps1 desde este catálogo. El script valida las rutas del ZIP y evita sobrescribir código ya recuperado. Después verificar el paquete, guardar el commit de importación, actualizar las fichas y publicar desde GitHub Desktop.
+- Repositorios: C:\workspace\wordpress-plugins\repos
+- Catálogo: C:\workspace\wordpress-plugins\portfolio
+- Originales: C:\workspace\wordpress-plugins\originals
 
 ## Trabajo posterior
 
-Auditoría completa, correcciones, pruebas funcionales, traducciones adicionales, portfolio web y programación del mantenimiento mensual. Ninguna versión se ha publicado o actualizado en WordPress.org durante la configuración. No existe todavía mantenimiento automático programado.
+Auditoría completa, correcciones, pruebas funcionales en WordPress, traducciones adicionales, portfolio web y programación del mantenimiento mensual. Ninguna versión se ha publicado o actualizado en WordPress.org durante la configuración. No existe todavía mantenimiento automático programado.
+
+La recuperación está completada y no queda ningún ZIP pendiente.

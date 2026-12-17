@@ -9,7 +9,8 @@
     "version": "1.0.1",
     "name": "Change Autosave Time",
     "desktop_registered": true,
-    "planned_github_url": "https://github.com/neothegod1996/change-autosave-interval"
+    "planned_github_url": "https://github.com/neothegod1996/change-autosave-interval",
+    "original_zip_sha256": "4453fd80d912a87329299cffe66b84f58a453eda852385b6f5352fb57e4f8e83"
   },
   {
     "checked_on": "2026-12-17",
@@ -21,7 +22,8 @@
     "version": "1.0.4",
     "name": "Change Empty Trash Time",
     "desktop_registered": true,
-    "planned_github_url": "https://github.com/neothegod1996/change-wp-empty-trash-time"
+    "planned_github_url": "https://github.com/neothegod1996/change-wp-empty-trash-time",
+    "original_zip_sha256": "1d5838e07ed96b4d7164adc7675af056eee72fd8cc06c7948127b8791bea37e2"
   },
   {
     "checked_on": "2026-12-17",
@@ -33,7 +35,8 @@
     "version": "1.0.4",
     "name": "Disable Trash",
     "desktop_registered": true,
-    "planned_github_url": "https://github.com/neothegod1996/disable-trash"
+    "planned_github_url": "https://github.com/neothegod1996/disable-trash",
+    "original_zip_sha256": "b7c76fa107214c97605549178b87caf8d427ad1f2c36288c1fd40c8aeb69f321"
   },
   {
     "checked_on": "2026-12-17",
@@ -45,66 +48,72 @@
     "version": "1.0.0",
     "name": "Disable WP Revisions",
     "desktop_registered": true,
-    "planned_github_url": "https://github.com/neothegod1996/disable-wp-revisions"
+    "planned_github_url": "https://github.com/neothegod1996/disable-wp-revisions",
+    "original_zip_sha256": "68b97737ae606a90a8dbe18c116c8359f6b6f0a1710862c4bc26cd87f9cce236"
   },
   {
     "checked_on": "2026-12-17",
     "slug": "limit-revisions",
-    "source_recovered": false,
+    "source_recovered": true,
     "wordpress_url": "https://wordpress.org/plugins/limit-revisions/",
     "active_installs_min": 1000,
-    "github_url": null,
+    "github_url": "https://github.com/neothegod1996/limit-revisions",
     "version": "1.0.0",
     "name": "Limit Revisions",
     "desktop_registered": true,
-    "planned_github_url": "https://github.com/neothegod1996/limit-revisions"
+    "planned_github_url": "https://github.com/neothegod1996/limit-revisions",
+    "original_zip_sha256": "2b5f7b4cef80cc589e3143d761f9994a108acc38e00820915906dd4cd4f2fc6e"
   },
   {
     "checked_on": "2026-12-17",
     "slug": "remove-web-field-from-comments-form",
-    "source_recovered": false,
+    "source_recovered": true,
     "wordpress_url": "https://wordpress.org/plugins/remove-web-field-from-comments-form/",
     "active_installs_min": 200,
-    "github_url": null,
+    "github_url": "https://github.com/neothegod1996/remove-web-field-from-comments-form",
     "version": "1.0.1",
     "name": "Remove Web Field From Comments Form",
     "desktop_registered": true,
-    "planned_github_url": "https://github.com/neothegod1996/remove-web-field-from-comments-form"
+    "planned_github_url": "https://github.com/neothegod1996/remove-web-field-from-comments-form",
+    "original_zip_sha256": "2f51bc8723942b0f990fd41c25f890c16dbbf2c04ce362d21c350fef68ec4392"
   },
   {
     "checked_on": "2026-12-17",
     "slug": "show-user-id",
-    "source_recovered": false,
+    "source_recovered": true,
     "wordpress_url": "https://wordpress.org/plugins/show-user-id/",
     "active_installs_min": 700,
-    "github_url": null,
+    "github_url": "https://github.com/neothegod1996/show-user-id",
     "version": "1.0.0",
     "name": "Show User ID",
     "desktop_registered": true,
-    "planned_github_url": "https://github.com/neothegod1996/show-user-id"
+    "planned_github_url": "https://github.com/neothegod1996/show-user-id",
+    "original_zip_sha256": "745887956d1fb341ad1e866afc140ad6c82e2c3a1abbc5ae77f8b76161884111"
   },
   {
     "checked_on": "2026-12-17",
     "slug": "show-user-password",
-    "source_recovered": false,
+    "source_recovered": true,
     "wordpress_url": "https://wordpress.org/plugins/show-user-password/",
     "active_installs_min": 100,
-    "github_url": null,
+    "github_url": "https://github.com/neothegod1996/show-user-password",
     "version": "1.0.0",
     "name": "Show User Password",
     "desktop_registered": true,
-    "planned_github_url": "https://github.com/neothegod1996/show-user-password"
+    "planned_github_url": "https://github.com/neothegod1996/show-user-password",
+    "original_zip_sha256": "12828a9e7bfecc251bc7fc5350d797ba9f23a9bf9643a43ea78e71616ec11e09"
   },
   {
     "checked_on": "2026-12-17",
     "slug": "show-user-registration-date",
-    "source_recovered": false,
+    "source_recovered": true,
     "wordpress_url": "https://wordpress.org/plugins/show-user-registration-date/",
     "active_installs_min": 800,
-    "github_url": null,
+    "github_url": "https://github.com/neothegod1996/show-user-registration-date",
     "version": "1.0.0",
     "name": "Show User Registration Date",
     "desktop_registered": true,
-    "planned_github_url": "https://github.com/neothegod1996/show-user-registration-date"
+    "planned_github_url": "https://github.com/neothegod1996/show-user-registration-date",
+    "original_zip_sha256": "0753922f8da3670b7138d2d08adbf9f4c9961d9e1bbec26b5f29104b5fbd3655"
   }
 ]
