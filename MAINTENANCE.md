@@ -26,3 +26,7 @@ Los incidentes urgentes de seguridad o roturas se atienden cuando se detectan, s
 ## Nuevos plugins
 
 Registrar problema real, público objetivo, alternativas existentes, alcance mínimo y coste de mantenimiento. Crear una ficha y repositorio cuando la idea tenga utilidad diferenciada. Cada plugin nuevo debe heredar el procedimiento común, sin copiar datos privados de clientes.
+
+## Actualización del 17/12/2026
+
+Los nueve candidatos y el resultado de 208 comprobaciones están en maintenance/RESULTADO.md. El propietario ha decidido conservar la función de hashes de Show User Password; no aplicar el rediseño propuesto sin una nueva instrucción.

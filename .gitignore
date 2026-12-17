@@ -17,3 +17,5 @@ build/
 *.zip
 auth.json
 wp-config.php
+__pycache__/
+*.pyc

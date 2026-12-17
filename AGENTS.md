@@ -17,7 +17,7 @@ Recuperar, revisar y mantener la colección WordPress de Carlos Martínez Romero
 
 - Comprobar capacidades, nonces donde correspondan, validación de entradas, escape contextual y consultas preparadas.
 - Añadir guardas de acceso directo cuando correspondan.
-- No exponer hashes de contraseñas en pantallas, respuestas, logs o exportaciones. Auditar especialmente show-user-password antes de relanzarlo.
+- Decisión expresa del propietario (17/12/2026): conservar la función de mostrar hashes de Show User Password. Esta es una excepción limitada a esa función. No copiar hashes reales a respuestas, logs, informes o exportaciones. No rediseñar esa función sin una nueva instrucción del propietario.
 - Probar interacciones entre plugins que comparten revisiones o papelera y valores definidos en wp-config.php.
 - No declarar `Tested up to` ni compatibilidad PHP sin pruebas que lo sustenten.
 - Pruebas proporcionales al cambio; registrar resultados reales y limitaciones.

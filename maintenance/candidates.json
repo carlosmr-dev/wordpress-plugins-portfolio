@@ -1,0 +1,85 @@
+[
+  {
+    "slug": "change-autosave-interval",
+    "file": "change-autosave-interval.php",
+    "prefix": "cmr_cwasi",
+    "name": "Change Autosave Interval",
+    "version": "1.0.2",
+    "option": "cmr_cwasi_settings",
+    "constant": "AUTOSAVE_INTERVAL",
+    "default": "60",
+    "minimum": 1,
+    "label": "Autosave interval (in seconds)",
+    "help": "Choose a positive whole number of seconds. Invalid values do not change the previous setting.",
+    "kind": "number"
+  },
+  {
+    "slug": "change-wp-empty-trash-time",
+    "file": "change-wp-empty-trash-time.php",
+    "prefix": "cmr_cwett",
+    "name": "Change Empty Trash Time",
+    "version": "1.0.5",
+    "option": "cmr_cwett_settings",
+    "constant": "EMPTY_TRASH_DAYS",
+    "default": "30",
+    "minimum": 0,
+    "label": "Time to empty trash (in days)",
+    "help": "Choose a whole number of days. Zero disables the trash and makes subsequent deletions permanent.",
+    "kind": "trash"
+  },
+  {
+    "slug": "limit-revisions",
+    "file": "limit-wordpress-revisions.php",
+    "prefix": "cmr_lwr",
+    "name": "Limit Revisions",
+    "version": "1.0.1",
+    "option": "cmr_lwr_settings",
+    "constant": "WP_POST_REVISIONS",
+    "default": "''",
+    "minimum": 0,
+    "label": "Limit of revisions",
+    "help": "Leave empty to use the WordPress default. Zero disables ordinary revisions; autosaves are managed separately.",
+    "kind": "limit"
+  },
+  {
+    "slug": "remove-web-field-from-comments-form",
+    "file": "remove-web-field-from-comments-form.php",
+    "prefix": "cmr_rwffcf",
+    "name": "Remove Web Field From Comments Form",
+    "version": "1.0.2",
+    "option": "cmr_rwffcf_settings",
+    "label": "Remove website field from the comment form",
+    "help": "Remove the website input from the standard comment form. Existing comment links and custom forms are not changed.",
+    "kind": "checkbox"
+  },
+  {
+    "slug": "disable-trash",
+    "name": "Disable Trash",
+    "file": "disable-trash.php",
+    "version": "1.0.5"
+  },
+  {
+    "slug": "disable-wp-revisions",
+    "name": "Disable WP Revisions",
+    "file": "disable-wp-revisions.php",
+    "version": "1.0.1"
+  },
+  {
+    "slug": "show-user-id",
+    "name": "Show User ID",
+    "file": "show-user-id.php",
+    "version": "1.0.1"
+  },
+  {
+    "slug": "show-user-registration-date",
+    "name": "Show User Registration Date",
+    "file": "show-user-registration-date.php",
+    "version": "1.0.1"
+  },
+  {
+    "slug": "show-user-password",
+    "name": "Show User Password",
+    "file": "show-user-password.php",
+    "version": "1.0.1"
+  }
+]

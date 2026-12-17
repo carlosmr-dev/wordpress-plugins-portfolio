@@ -35,3 +35,7 @@
 Correcciones, pruebas funcionales en WordPress, traducciones adicionales, portfolio web y programación del mantenimiento mensual. Ninguna versión se ha publicado o actualizado en WordPress.org durante la configuración. No existe todavía mantenimiento automático programado.
 
 La recuperación está completada y no queda ningún ZIP pendiente.
+
+## Mantenimiento preparado
+
+Nueve candidatos corregidos y 208 comprobaciones funcionales superadas. Ver maintenance/RESULTADO.md. Quedan controles adicionales de publicación y despliegue en WordPress.org.

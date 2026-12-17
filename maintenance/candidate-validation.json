@@ -1,0 +1,234 @@
+{
+  "original_zip_hashes_verified": 9,
+  "candidates": [
+    {
+      "slug": "change-autosave-interval",
+      "version": "1.0.2",
+      "catalogs": [
+        {
+          "locale": "en_US",
+          "entries": 5
+        },
+        {
+          "locale": "es_ES",
+          "entries": 5
+        }
+      ],
+      "package": "change-autosave-interval-1.0.2-candidate.zip",
+      "package_sha256": "9e110f7845e026030e0f85a4cccc7ee1e641c4a6cb3cd68b791f8c17490d4d40",
+      "files": {
+        "change-autosave-interval.php": "78eadf506e23f0abb75918ab6724eccf788b7481cc5ebdc2f2928153400a7030",
+        "languages/change-autosave-interval-en_US.mo": "f8b791e4aa2426f90bde77eca30e0331dd716fe3a66163fcd1f6d4b3628ba208",
+        "languages/change-autosave-interval-en_US.po": "5bf5ad08bf40191d9db791e014f95ed54a4dfcff6d10be1e48294211a10e5f13",
+        "languages/change-autosave-interval-es_ES.mo": "9d22acf7cf2e81e3a5e06f772dd1393b41145700f52bc09f974835c1f37d0574",
+        "languages/change-autosave-interval-es_ES.po": "175f127106a42e1d112196af174fb594f4cf1acc481899cb81cbd68beda6b1e1",
+        "languages/change-autosave-interval.pot": "d70cefd0b6adf37ece85407a42ed7921f43682b8b50e505dd7be0e693ef3e9c1",
+        "readme.txt": "87b920d4a7174aaae1e9a0aa48d020b35e06999c2a26ed0a538d5e2e9170062f",
+        "uninstall.php": "f4744f17ddc9dc92f7164924fadd84b436bc0a4266d925cd132d80cee6157f40"
+      }
+    },
+    {
+      "slug": "change-wp-empty-trash-time",
+      "version": "1.0.5",
+      "catalogs": [
+        {
+          "locale": "en_US",
+          "entries": 7
+        },
+        {
+          "locale": "es_ES",
+          "entries": 7
+        }
+      ],
+      "package": "change-wp-empty-trash-time-1.0.5-candidate.zip",
+      "package_sha256": "64a805350a2a0810a3897f49aada20e6874f65204bc7a11cb363a63a5b07eacd",
+      "files": {
+        "change-wp-empty-trash-time.php": "abc06323de8b8117226899aaf61bd1f00be16706c7ee29b560da0a8ea168d4b4",
+        "languages/change-wp-empty-trash-time-en_US.mo": "9f1d439de24e18d152ab86c88ccfdc1042b38414bc4c58f4e8d7fabc2f0db9c0",
+        "languages/change-wp-empty-trash-time-en_US.po": "86dc2eee96a91235d0464f33a69821a21055ddc26e1b281df38fc73834eb5217",
+        "languages/change-wp-empty-trash-time-es_ES.mo": "61a7d98379fb5e7bafec27d8b8edbeb3e6e53f8c12a97fcc42808fcf8111a1f7",
+        "languages/change-wp-empty-trash-time-es_ES.po": "86a2fb7ea4d83885e21d6e7c69b9186b872e887ddfbb28b6f270932213723a99",
+        "languages/change-wp-empty-trash-time.pot": "bfaede085630402bfca372bcd21090a070140f53c17a7d11b1c981b3e648367e",
+        "readme.txt": "3b9c76c1390aff04e96d9a6bcf745cda9cafd6985f42680a3a5e8f7f8d74539e",
+        "uninstall.php": "c80e37192a14bf623726ab1a36ccf9e2b29f9ef0f44ee7834622694757d29754"
+      }
+    },
+    {
+      "slug": "limit-revisions",
+      "version": "1.0.1",
+      "catalogs": [
+        {
+          "locale": "en_US",
+          "entries": 5
+        },
+        {
+          "locale": "es_ES",
+          "entries": 5
+        }
+      ],
+      "package": "limit-revisions-1.0.1-candidate.zip",
+      "package_sha256": "bf29f846c35420a7862887b2da72f3104c4c5e27528de392c845a49492c15408",
+      "files": {
+        "languages/limit-revisions-en_US.mo": "c7b3a4f995049f0cf054fcacfd22c12b301a6e7d88b5b87f9d589fe29cd188e0",
+        "languages/limit-revisions-en_US.po": "e53e8b568b26184d006da8ae55e58f9b84201dcfe600988c4c0d7f4a6e3f3af9",
+        "languages/limit-revisions-es_ES.mo": "cf0b95969d4a7700657e0a1755d929d5428baf54465c16eec65d67747ef4fe1a",
+        "languages/limit-revisions-es_ES.po": "f0b32fb1e5869c9261753ce77549fb85044a186ed3b622547c1e0a4b8697c781",
+        "languages/limit-revisions.pot": "f23323a0a12848b7cdf78a196f4f16d866b4196dfe64ef2f856f92e6d95359a7",
+        "limit-wordpress-revisions.php": "46cd68c157af6932b2f434b1dad2c533dc403b01c905b3d606cade7e0f2169f6",
+        "readme.txt": "92e39379d54e47dce65b064de8f7ac1c6253eca9eb26c059602cc73995d93427",
+        "uninstall.php": "b045ae10f1f535474bd746bb9b8edf098e9af55f0c8b23b78f856d4ff3f2cf62"
+      }
+    },
+    {
+      "slug": "remove-web-field-from-comments-form",
+      "version": "1.0.2",
+      "catalogs": [
+        {
+          "locale": "en_US",
+          "entries": 4
+        },
+        {
+          "locale": "es_ES",
+          "entries": 4
+        }
+      ],
+      "package": "remove-web-field-from-comments-form-1.0.2-candidate.zip",
+      "package_sha256": "4ad14ab2d65a4dae03d336b600f36ff9184fec3b619543183da11f5c95d41108",
+      "files": {
+        "languages/remove-web-field-from-comments-form-en_US.mo": "c3ab321995d9e5cc11a5a0c19522665bb465479f88836660c83c333055be66a5",
+        "languages/remove-web-field-from-comments-form-en_US.po": "17efe81b9dd26308deff1f81933b438f970763cb4ec7f605dcd6a9d25872e654",
+        "languages/remove-web-field-from-comments-form-es_ES.mo": "433d8288fe5811ffe4c882d161c55d745600059ef3fe48ce3d4fb4afe435f214",
+        "languages/remove-web-field-from-comments-form-es_ES.po": "2763d256c5d3e65a5837cd1187de005763ddadd20ab18f8bc0477a8f279c4269",
+        "languages/remove-web-field-from-comments-form.pot": "a85d677b3511972ccacb8aae8e91234e88f3ae47fb3a60d052e80647e14079a6",
+        "readme.txt": "e8952c3a0105043b3b4f81e8a08361b1796971ac6508e9b335b1708bc468411f",
+        "remove-web-field-from-comments-form.php": "e7fbd999e0d0190cdff45fccc94359d4adcc52ae4a8abf9dfe980c8988d2e962",
+        "uninstall.php": "aaf5afc45e8668e628417a7da927ab0b9dd2ad9a4d67628e8db258285b799064"
+      }
+    },
+    {
+      "slug": "disable-trash",
+      "version": "1.0.5",
+      "catalogs": [
+        {
+          "locale": "en_US",
+          "entries": 3
+        },
+        {
+          "locale": "es_ES",
+          "entries": 3
+        }
+      ],
+      "package": "disable-trash-1.0.5-candidate.zip",
+      "package_sha256": "bad055f240df4b0bb2861c4ed3733b1f58b30b9301647962d15bc64f2fd8cb61",
+      "files": {
+        "disable-trash.php": "f2c58dd444debdfcac50c11cf7eb0d2d271b08d62a227aae917d58ba092b0cab",
+        "languages/disable-trash-en_US.mo": "d259805563b62935c4ea41bad2b5bc58b7e31c767bf28b7e1c804b6795bcc7bd",
+        "languages/disable-trash-en_US.po": "ce27180581e5951da2d2241a2a33964cead8ae13d289de302b92dc97bef06b43",
+        "languages/disable-trash-es_ES.mo": "e9e367156276aae7ed755561d49848f4acfbe57568c229b368680b3531c929ce",
+        "languages/disable-trash-es_ES.po": "45fec3b989dfc12484da015984ec70a636e7b7c20595b9ab23207336b26b8f0b",
+        "languages/disable-trash.pot": "f28aab07a3a853db4787a22c28ede9f9c5bfffe6c58b8f8a55e83980d031a809",
+        "readme.txt": "ec9086ef6d1733001abb4e34c2318b0bf1c8e95b3ba0c7159b427d6133354d88"
+      }
+    },
+    {
+      "slug": "disable-wp-revisions",
+      "version": "1.0.1",
+      "catalogs": [
+        {
+          "locale": "en_US",
+          "entries": 3
+        },
+        {
+          "locale": "es_ES",
+          "entries": 3
+        }
+      ],
+      "package": "disable-wp-revisions-1.0.1-candidate.zip",
+      "package_sha256": "6ee0625e98073d69f66e64ff44fa2b75177f14240f7813b6d618c57c22eec67a",
+      "files": {
+        "disable-wp-revisions.php": "656936be964c1fa73688080b8a2e19e12244bf4f19a5f28ea799e5f024d1226a",
+        "languages/disable-wp-revisions-en_US.mo": "cb581feadf7f729f75d04cec81187e9e019d31f87b1135c75736a1e0c613f579",
+        "languages/disable-wp-revisions-en_US.po": "d4174fcaad8f47b5b69d36cc752a5c2557a1fd74b1ef1f248ce198349ddb24e0",
+        "languages/disable-wp-revisions-es_ES.mo": "28e63371ae5c2d62396c34cb8c142a7acd301df46badfbbf95bf01fbf3270743",
+        "languages/disable-wp-revisions-es_ES.po": "3b3b04e66a02e23a0307fb9466191e0063eaa2e47955974a84d7baf2705b0f5d",
+        "languages/disable-wp-revisions.pot": "b9caa913ab9ceb6d797a3efb6feb98211e9d2ac44387c22df9e5d399b7dcc617",
+        "readme.txt": "94c87b6648f73660867f496394d02e5c24c2730d883ce2ea84be2eaf0fcc17a2"
+      }
+    },
+    {
+      "slug": "show-user-id",
+      "version": "1.0.1",
+      "catalogs": [
+        {
+          "locale": "en_US",
+          "entries": 3
+        },
+        {
+          "locale": "es_ES",
+          "entries": 3
+        }
+      ],
+      "package": "show-user-id-1.0.1-candidate.zip",
+      "package_sha256": "ed3777e567b633c140d90862fa38e35adeba60028644fc16042d5c0f7d3f0dc2",
+      "files": {
+        "languages/show-user-id-en_US.mo": "87e222d97795ee5af59a8846bc545fd800c1b9f7444798344e38793684af8a17",
+        "languages/show-user-id-en_US.po": "84468abfce14795b1f2b851835d94341f2fc822262614f1cf6220b0367a5d7bb",
+        "languages/show-user-id-es_ES.mo": "4a6c63daf997e686632bd6c1a8f560d4eb07fe3656d647ff9c4bf376f5705040",
+        "languages/show-user-id-es_ES.po": "20be4e2f174631a47dbf52a26de2ecdf1a3e9a6fc1025ac78188e29b4c43d9e7",
+        "languages/show-user-id.pot": "5a0ce7340ee63850786fe41adc5c136ba68f5e245129ff28bd4022e3b3638972",
+        "readme.txt": "03f456beac7b45be71e4e2c7f9a70ca79b7e453501b6d55a67f5a67f241b8fe3",
+        "show-user-id.php": "56a513675d5187fa0137f67d1cb8286c5be7d69b6197c88d6f1395e5120faeb6"
+      }
+    },
+    {
+      "slug": "show-user-registration-date",
+      "version": "1.0.1",
+      "catalogs": [
+        {
+          "locale": "en_US",
+          "entries": 3
+        },
+        {
+          "locale": "es_ES",
+          "entries": 3
+        }
+      ],
+      "package": "show-user-registration-date-1.0.1-candidate.zip",
+      "package_sha256": "c24f680c1b6ca6fe7bbc18b9fccda41a8936c530e87e6279265fbe197ee2adb7",
+      "files": {
+        "languages/show-user-registration-date-en_US.mo": "718d8a153d6805dbe3fc9b0057e196b64ac38a9463656961e740e869b4e644e4",
+        "languages/show-user-registration-date-en_US.po": "36b4a1383eafb5f7229803a67f7aea3535af2df4d0d21ffa751a2d0a04810689",
+        "languages/show-user-registration-date-es_ES.mo": "8214bb15e13cafbd6bcd14d476f32238f01a72b640bf95b3a02e888476cf2ab4",
+        "languages/show-user-registration-date-es_ES.po": "0ae83908d8bf1b3f0e9b96c9644d21c23cbb8fb7ded504bc45f87be6dd97852b",
+        "languages/show-user-registration-date.pot": "0c1065a30aed234b740b0bc5d0114ba77db507321e591759469c2117f08c4bd4",
+        "readme.txt": "b92850e599a49d41baa47f1bdc0540cd91df44a82f7d280d72d9e6345bcd78d7",
+        "show-user-registration-date.php": "06eb69f7e6364c82a2a3d16e0f81af71352657f8a6e1f8a8da1a0de387586cba"
+      }
+    },
+    {
+      "slug": "show-user-password",
+      "version": "1.0.1",
+      "catalogs": [
+        {
+          "locale": "en_US",
+          "entries": 3
+        },
+        {
+          "locale": "es_ES",
+          "entries": 3
+        }
+      ],
+      "package": "show-user-password-1.0.1-candidate.zip",
+      "package_sha256": "68a663f602dec3817b1022d7ef9d914ae315d91fe792ad15435f750b6bb6cd7d",
+      "files": {
+        "languages/show-user-password-en_US.mo": "e901a34fe2475394890565556e85054811718da144b02fdc55b0ba119434b149",
+        "languages/show-user-password-en_US.po": "d09b2dc8966cd5939b915a7aeb054dbf996aefee0f52df4d2dc890c12ad986a7",
+        "languages/show-user-password-es_ES.mo": "4b47592ee7c052a5d11ad8023da87a8ddbf314bca532583943ae5e6f448ae939",
+        "languages/show-user-password-es_ES.po": "a870647ad1e8697d0f8d58b5a379a669978aa524170651edf976d625f20d8f6b",
+        "languages/show-user-password.pot": "4ee24ca661c9d237faafaa35b294c6a1be4200b1e56471d747de89fd13a4b27c",
+        "readme.txt": "6bf3ce066bee786f787665dc07d0040f1520772c17af05de88dcfa0a1496020a",
+        "show-user-password.php": "883660bb7d18dc3df0c8a7c7e2216d47acd62f2acc416d19b8d02c8186c0eede"
+      }
+    }
+  ]
+}

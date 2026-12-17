@@ -1,5 +1,7 @@
 # Auditoría de código — 17 diciembre 2026
 
+**Actualización:** correcciones preparadas y 208 comprobaciones funcionales superadas en dos entornos. Consultar [resultado de mantenimiento](maintenance/RESULTADO.md). El contenido siguiente describe la auditoría histórica de las versiones originales.
+
 Revisión estática completa del código original de los nueve plugins: **13 archivos PHP, 412 líneas**, nueve readme.txt y todos los catálogos incluidos. Se han verificado **52 archivos originales** y la correspondencia de los **ocho MO con sus PO**.
 
 El [informe completo](audits/2026-12-17/REVISION_COMPLETA.md) contiene evidencias, prioridades, diagnóstico por plugin y casos de prueba pendientes. El [inventario verificable](audits/2026-12-17/inventory.json) se genera mediante [audit_inventory.py](scripts/audit_inventory.py).

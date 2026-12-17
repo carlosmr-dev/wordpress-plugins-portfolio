@@ -10,7 +10,10 @@
     "name": "Change Autosave Time",
     "desktop_registered": true,
     "planned_github_url": "https://github.com/neothegod1996/change-autosave-interval",
-    "original_zip_sha256": "4453fd80d912a87329299cffe66b84f58a453eda852385b6f5352fb57e4f8e83"
+    "original_zip_sha256": "4453fd80d912a87329299cffe66b84f58a453eda852385b6f5352fb57e4f8e83",
+    "maintenance_candidate": "1.0.2",
+    "maintenance_branch": "fix/maintenance-2026-12",
+    "validation": "208 checks across WordPress 6.8.13/PHP 8.3.37 and WordPress 7.2/PHP 8.4.28"
   },
   {
     "checked_on": "2026-12-17",
@@ -23,7 +26,10 @@
     "name": "Change Empty Trash Time",
     "desktop_registered": true,
     "planned_github_url": "https://github.com/neothegod1996/change-wp-empty-trash-time",
-    "original_zip_sha256": "1d5838e07ed96b4d7164adc7675af056eee72fd8cc06c7948127b8791bea37e2"
+    "original_zip_sha256": "1d5838e07ed96b4d7164adc7675af056eee72fd8cc06c7948127b8791bea37e2",
+    "maintenance_candidate": "1.0.5",
+    "maintenance_branch": "fix/maintenance-2026-12",
+    "validation": "208 checks across WordPress 6.8.13/PHP 8.3.37 and WordPress 7.2/PHP 8.4.28"
   },
   {
     "checked_on": "2026-12-17",
@@ -36,7 +42,10 @@
     "name": "Disable Trash",
     "desktop_registered": true,
     "planned_github_url": "https://github.com/neothegod1996/disable-trash",
-    "original_zip_sha256": "b7c76fa107214c97605549178b87caf8d427ad1f2c36288c1fd40c8aeb69f321"
+    "original_zip_sha256": "b7c76fa107214c97605549178b87caf8d427ad1f2c36288c1fd40c8aeb69f321",
+    "maintenance_candidate": "1.0.5",
+    "maintenance_branch": "fix/maintenance-2026-12",
+    "validation": "208 checks across WordPress 6.8.13/PHP 8.3.37 and WordPress 7.2/PHP 8.4.28"
   },
   {
     "checked_on": "2026-12-17",
@@ -49,7 +58,10 @@
     "name": "Disable WP Revisions",
     "desktop_registered": true,
     "planned_github_url": "https://github.com/neothegod1996/disable-wp-revisions",
-    "original_zip_sha256": "68b97737ae606a90a8dbe18c116c8359f6b6f0a1710862c4bc26cd87f9cce236"
+    "original_zip_sha256": "68b97737ae606a90a8dbe18c116c8359f6b6f0a1710862c4bc26cd87f9cce236",
+    "maintenance_candidate": "1.0.1",
+    "maintenance_branch": "fix/maintenance-2026-12",
+    "validation": "208 checks across WordPress 6.8.13/PHP 8.3.37 and WordPress 7.2/PHP 8.4.28"
   },
   {
     "checked_on": "2026-12-17",
@@ -62,7 +74,10 @@
     "name": "Limit Revisions",
     "desktop_registered": true,
     "planned_github_url": "https://github.com/neothegod1996/limit-revisions",
-    "original_zip_sha256": "2b5f7b4cef80cc589e3143d761f9994a108acc38e00820915906dd4cd4f2fc6e"
+    "original_zip_sha256": "2b5f7b4cef80cc589e3143d761f9994a108acc38e00820915906dd4cd4f2fc6e",
+    "maintenance_candidate": "1.0.1",
+    "maintenance_branch": "fix/maintenance-2026-12",
+    "validation": "208 checks across WordPress 6.8.13/PHP 8.3.37 and WordPress 7.2/PHP 8.4.28"
   },
   {
     "checked_on": "2026-12-17",
@@ -75,7 +90,10 @@
     "name": "Remove Web Field From Comments Form",
     "desktop_registered": true,
     "planned_github_url": "https://github.com/neothegod1996/remove-web-field-from-comments-form",
-    "original_zip_sha256": "2f51bc8723942b0f990fd41c25f890c16dbbf2c04ce362d21c350fef68ec4392"
+    "original_zip_sha256": "2f51bc8723942b0f990fd41c25f890c16dbbf2c04ce362d21c350fef68ec4392",
+    "maintenance_candidate": "1.0.2",
+    "maintenance_branch": "fix/maintenance-2026-12",
+    "validation": "208 checks across WordPress 6.8.13/PHP 8.3.37 and WordPress 7.2/PHP 8.4.28"
   },
   {
     "checked_on": "2026-12-17",
@@ -88,7 +106,10 @@
     "name": "Show User ID",
     "desktop_registered": true,
     "planned_github_url": "https://github.com/neothegod1996/show-user-id",
-    "original_zip_sha256": "745887956d1fb341ad1e866afc140ad6c82e2c3a1abbc5ae77f8b76161884111"
+    "original_zip_sha256": "745887956d1fb341ad1e866afc140ad6c82e2c3a1abbc5ae77f8b76161884111",
+    "maintenance_candidate": "1.0.1",
+    "maintenance_branch": "fix/maintenance-2026-12",
+    "validation": "208 checks across WordPress 6.8.13/PHP 8.3.37 and WordPress 7.2/PHP 8.4.28"
   },
   {
     "checked_on": "2026-12-17",
@@ -101,7 +122,10 @@
     "name": "Show User Password",
     "desktop_registered": true,
     "planned_github_url": "https://github.com/neothegod1996/show-user-password",
-    "original_zip_sha256": "12828a9e7bfecc251bc7fc5350d797ba9f23a9bf9643a43ea78e71616ec11e09"
+    "original_zip_sha256": "12828a9e7bfecc251bc7fc5350d797ba9f23a9bf9643a43ea78e71616ec11e09",
+    "maintenance_candidate": "1.0.1",
+    "maintenance_branch": "fix/maintenance-2026-12",
+    "validation": "208 checks across WordPress 6.8.13/PHP 8.3.37 and WordPress 7.2/PHP 8.4.28"
   },
   {
     "checked_on": "2026-12-17",
@@ -114,6 +138,9 @@
     "name": "Show User Registration Date",
     "desktop_registered": true,
     "planned_github_url": "https://github.com/neothegod1996/show-user-registration-date",
-    "original_zip_sha256": "0753922f8da3670b7138d2d08adbf9f4c9961d9e1bbec26b5f29104b5fbd3655"
+    "original_zip_sha256": "0753922f8da3670b7138d2d08adbf9f4c9961d9e1bbec26b5f29104b5fbd3655",
+    "maintenance_candidate": "1.0.1",
+    "maintenance_branch": "fix/maintenance-2026-12",
+    "validation": "208 checks across WordPress 6.8.13/PHP 8.3.37 and WordPress 7.2/PHP 8.4.28"
   }
 ]

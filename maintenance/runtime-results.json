@@ -1,0 +1,96 @@
+{
+  "matrices": [
+    {
+      "cases": [
+        {
+          "failed": 0,
+          "case": "default",
+          "passed": 64
+        },
+        {
+          "failed": 0,
+          "case": "active",
+          "passed": 7
+        },
+        {
+          "failed": 0,
+          "case": "both",
+          "passed": 7
+        },
+        {
+          "failed": 0,
+          "case": "reverse",
+          "passed": 7
+        },
+        {
+          "failed": 0,
+          "case": "config",
+          "passed": 8
+        },
+        {
+          "failed": 0,
+          "case": "zero",
+          "passed": 3
+        },
+        {
+          "failed": 0,
+          "case": "spanish",
+          "passed": 8
+        }
+      ],
+      "php": "8.3.37",
+      "plugin_warnings": 0,
+      "wordpress": "6.8.13",
+      "passed": 104,
+      "failed": 0
+    },
+    {
+      "cases": [
+        {
+          "failed": 0,
+          "case": "default",
+          "passed": 64
+        },
+        {
+          "failed": 0,
+          "case": "active",
+          "passed": 7
+        },
+        {
+          "failed": 0,
+          "case": "both",
+          "passed": 7
+        },
+        {
+          "failed": 0,
+          "case": "reverse",
+          "passed": 7
+        },
+        {
+          "failed": 0,
+          "case": "config",
+          "passed": 8
+        },
+        {
+          "failed": 0,
+          "case": "zero",
+          "passed": 3
+        },
+        {
+          "failed": 0,
+          "case": "spanish",
+          "passed": 8
+        }
+      ],
+      "php": "8.4.28",
+      "plugin_warnings": 0,
+      "wordpress": "7.2",
+      "passed": 104,
+      "failed": 0
+    }
+  ],
+  "passed": 208,
+  "date": "2026-12-17",
+  "failed": 0,
+  "method": "Observed real WordPress Playground responses; PHP WebAssembly and SQLite"
+}
