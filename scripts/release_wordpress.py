@@ -33,7 +33,7 @@ def build(source_root, output):
         if not source.exists():
             command(['git', 'clone', '--no-checkout', '--depth=1',
                      '--branch=fix/maintenance-2026-12',
-                     'https://github.com/neothegod1996/' + slug + '.git', str(source)])
+                     'https://github.com/carlosmr-dev/' + slug + '.git', str(source)])
             command(['git', '-C', str(source), 'checkout', '--detach', item['commit']])
         head = command(['git', '-C', str(source), 'rev-parse', 'HEAD'], capture_output=True).stdout.strip()
         assert head == item['commit'], 'Unexpected source commit: ' + slug
