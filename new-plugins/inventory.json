@@ -20,7 +20,7 @@
       "languages/show-post-id-es_ES.po": "b7cc3190a4c774ba8589519f8bd17aac633176f9e33a59688879bcf50a637a37",
       "languages/show-post-id.pot": "c95624d11d0695d5e2fd74727ada245f206c62a81fe9cdd51539e398b1655565"
     },
-    "github_url": "https://github.com/neothegod1996/show-post-id",
+    "github_url": "https://github.com/carlosmr-dev/show-post-id",
     "github_commit": "d4b57a2502f287c2f0ba7e6ab077c932088ea9af",
     "github_uploaded": true,
     "wordpress_org_status": "Not submitted; development draft 0.1.0"
@@ -46,7 +46,7 @@
       "languages/show-page-template-es_ES.po": "ba6f308b48dfadfd67b9ab965d22f8d1a733a572d209e890a3d26a0e53d8be8a",
       "languages/show-page-template.pot": "c77ab73f77f1747f4c282be78b0852e79d6f46ea412f1e30b041d9d6cb320ef8"
     },
-    "github_url": "https://github.com/neothegod1996/show-page-template",
+    "github_url": "https://github.com/carlosmr-dev/show-page-template",
     "github_commit": "043eac71249937d81905cdd7a06eefc8d0ea0bf1",
     "github_uploaded": true,
     "wordpress_org_status": "Not submitted; development draft 0.1.0"
@@ -72,7 +72,7 @@
       "languages/show-last-editor-es_ES.po": "e85469d2118a8e262306afa6b319a324b9b3ec86cc48a45ba5c2afe5d3206a08",
       "languages/show-last-editor.pot": "635b7f0b60b1e8bedebe0fdbc6f3365e3ff4b1153a6896de8c8f19d0c0b1e93e"
     },
-    "github_url": "https://github.com/neothegod1996/show-last-editor",
+    "github_url": "https://github.com/carlosmr-dev/show-last-editor",
     "github_commit": "9937e67f4cc887a13b71eafc3d369d5c143d5ebf",
     "github_uploaded": true,
     "wordpress_org_status": "Not submitted; development draft 0.1.0"
@@ -98,7 +98,7 @@
       "languages/show-last-modified-date-es_ES.po": "f87ba2430452647f050c3402d9bc15b0b56bc6ef316b25f8696c99847c6770c3",
       "languages/show-last-modified-date.pot": "959c4c8ab2c8ec208d4019669e7e128e6ea29369ef405285f5e53a40f2d0ea38"
     },
-    "github_url": "https://github.com/neothegod1996/show-last-modified-date",
+    "github_url": "https://github.com/carlosmr-dev/show-last-modified-date",
     "github_commit": "00f742b1770e8e399bc238a79627aa0cbc810f72",
     "github_uploaded": true,
     "wordpress_org_status": "Not submitted; development draft 0.1.0"
@@ -124,7 +124,7 @@
       "languages/show-media-file-size-es_ES.po": "a292b88a98664fed28d886675328da6f1fc79a2eb66df1ccd9fcbeaf5b0fe13b",
       "languages/show-media-file-size.pot": "1dbd54dadef619541525d7bf603aeef27d22d68876384689096179b5a1becf3f"
     },
-    "github_url": "https://github.com/neothegod1996/show-media-file-size",
+    "github_url": "https://github.com/carlosmr-dev/show-media-file-size",
     "github_commit": "f97cd656eb35eb9a68bf1f3a1f588b6f1de454fa",
     "github_uploaded": true,
     "wordpress_org_status": "Not submitted; development draft 0.1.0"
@@ -150,7 +150,7 @@
       "languages/disable-self-pingbacks-es_ES.po": "68117bfdc86d59c58a7115064870324865c8eee328b42fc008b11bb19abbb736",
       "languages/disable-self-pingbacks.pot": "bb40daaf37b03ccc6a7f50ebfa82b337f4e121bd014990b31613a0decfd0bb3b"
     },
-    "github_url": "https://github.com/neothegod1996/disable-self-pingbacks",
+    "github_url": "https://github.com/carlosmr-dev/disable-self-pingbacks",
     "github_commit": "60cfc5ca0e67b0071e763a0b24154cd29274d5fe",
     "github_uploaded": true,
     "wordpress_org_status": "Not submitted; development draft 0.1.0"
@@ -176,7 +176,7 @@
       "languages/disable-comment-autolinks-es_ES.po": "3bf2e10ba0db2fe2ff01903e68c88913f2bdca8e23eb4a7de3227ae7a0397498",
       "languages/disable-comment-autolinks.pot": "bb40daaf37b03ccc6a7f50ebfa82b337f4e121bd014990b31613a0decfd0bb3b"
     },
-    "github_url": "https://github.com/neothegod1996/disable-comment-autolinks",
+    "github_url": "https://github.com/carlosmr-dev/disable-comment-autolinks",
     "github_commit": "06315a077ef6ce95c58721674eff27f31f7bdaae",
     "github_uploaded": true,
     "wordpress_org_status": "Not submitted; development draft 0.1.0"
@@ -202,7 +202,7 @@
       "languages/remove-comment-author-links-es_ES.po": "6346be2e9d1a2241ba98a8f603b88887e0740a4215f70ec13cc1ab4b1720a0fc",
       "languages/remove-comment-author-links.pot": "bb40daaf37b03ccc6a7f50ebfa82b337f4e121bd014990b31613a0decfd0bb3b"
     },
-    "github_url": "https://github.com/neothegod1996/remove-comment-author-links",
+    "github_url": "https://github.com/carlosmr-dev/remove-comment-author-links",
     "github_commit": "b381b3ee68d834001dbfe1580effae1a06d00f4b",
     "github_uploaded": true,
     "wordpress_org_status": "Not submitted; development draft 0.1.0"
@@ -229,7 +229,7 @@
       "languages/limit-image-upload-dimensions-es_ES.po": "d20477ffa388fb530b7f2e74189251db65b6d6b70f39ffb718572e1321b3315c",
       "languages/limit-image-upload-dimensions.pot": "5fd47a5cf4dc1f7ca535ebd159c587e231b6e2600a7cb8510e1474c16ac06c9f"
     },
-    "github_url": "https://github.com/neothegod1996/limit-image-upload-dimensions",
+    "github_url": "https://github.com/carlosmr-dev/limit-image-upload-dimensions",
     "github_commit": "5a25fdb9e9860493b3fde199aac9002aa1f147d3",
     "github_uploaded": true,
     "wordpress_org_status": "Not submitted; development draft 0.1.0"
@@ -256,7 +256,7 @@
       "languages/hide-admin-bar-by-role-es_ES.po": "58ff1513a918de03cd93963833fc4e67e69e5abc8182a04bb3a385b964a3144f",
       "languages/hide-admin-bar-by-role.pot": "5bd32bc7fc5effc94218a527022e15f09381da7c9fd9d59c81948a300b0b104a"
     },
-    "github_url": "https://github.com/neothegod1996/hide-admin-bar-by-role",
+    "github_url": "https://github.com/carlosmr-dev/hide-admin-bar-by-role",
     "github_commit": "a2004cbabd83f667873f6629aaf0535bbe607e29",
     "github_uploaded": true,
     "wordpress_org_status": "Not submitted; development draft 0.1.0"

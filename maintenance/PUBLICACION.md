@@ -2,7 +2,7 @@
 
 Publicación completada por SVN el 17/12/2026. Los nueve paquetes pasaron Plugin Check sin errores. Las nueve fichas de WordPress.org muestran las versiones nuevas y sus enlaces ZIP correspondientes. El directorio avisa de una espera aproximada de seis horas antes de distribuir estas versiones como actualizaciones automáticas.
 
-Ejecución correcta: https://github.com/neothegod1996/wordpress-plugins-portfolio/actions/runs/50087743851
+Ejecución correcta: https://github.com/carlosmr-dev/wordpress-plugins-portfolio/actions/runs/50087743851
 
 El registro estructurado de las versiones y enlaces comprobados está en `publication-result.json`. La comprobación final verificó las versiones y enlaces de las fichas; no volvió a descargar los ZIP del directorio para comparar sus bytes.
 

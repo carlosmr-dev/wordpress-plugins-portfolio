@@ -4,19 +4,23 @@ Catálogo de recuperación y mantenimiento de los plugins de [carlosmr96](https:
 
 Código: un repositorio independiente por plugin. Este repositorio contiene el inventario, las métricas y el procedimiento común. Las carpetas hermanas de plugins no se incluyen en este repositorio.
 
+## Mantenimiento
+
+Los nueve plugins publicados integran en `main` el mantenimiento de [las versiones estables](maintenance/release-manifest.json). El manifiesto conserva los commits originales de entrega. Los otros diez plugins siguen en desarrollo.
+
 ## Estado inicial · 17 diciembre 2026
 
 | Plugin | Versión publicada | Instalaciones activas (mínimo mostrado) | Código original | Repositorio |
 | --- | --- | ---: | --- | --- |
-| [Change Autosave Time](https://wordpress.org/plugins/change-autosave-interval/) | 1.0.1 | 100+ | Recuperado | [GitHub](https://github.com/neothegod1996/change-autosave-interval) |
-| [Change Empty Trash Time](https://wordpress.org/plugins/change-wp-empty-trash-time/) | 1.0.4 | 1.000+ | Recuperado | [GitHub](https://github.com/neothegod1996/change-wp-empty-trash-time) |
-| [Disable Trash](https://wordpress.org/plugins/disable-trash/) | 1.0.4 | 60+ | Recuperado | [GitHub](https://github.com/neothegod1996/disable-trash) |
-| [Disable WP Revisions](https://wordpress.org/plugins/disable-wp-revisions/) | 1.0.0 | 300+ | Recuperado | [GitHub](https://github.com/neothegod1996/disable-wp-revisions) |
-| [Limit Revisions](https://wordpress.org/plugins/limit-revisions/) | 1.0.0 | 1.000+ | Recuperado | [GitHub](https://github.com/neothegod1996/limit-revisions) |
-| [Remove Web Field From Comments Form](https://wordpress.org/plugins/remove-web-field-from-comments-form/) | 1.0.1 | 200+ | Recuperado | [GitHub](https://github.com/neothegod1996/remove-web-field-from-comments-form) |
-| [Show User ID](https://wordpress.org/plugins/show-user-id/) | 1.0.0 | 700+ | Recuperado | [GitHub](https://github.com/neothegod1996/show-user-id) |
-| [Show User Password](https://wordpress.org/plugins/show-user-password/) | 1.0.0 | 100+ | Recuperado | [GitHub](https://github.com/neothegod1996/show-user-password) |
-| [Show User Registration Date](https://wordpress.org/plugins/show-user-registration-date/) | 1.0.0 | 800+ | Recuperado | [GitHub](https://github.com/neothegod1996/show-user-registration-date) |
+| [Change Autosave Time](https://wordpress.org/plugins/change-autosave-interval/) | 1.0.1 | 100+ | Recuperado | [GitHub](https://github.com/carlosmr-dev/change-autosave-interval) |
+| [Change Empty Trash Time](https://wordpress.org/plugins/change-wp-empty-trash-time/) | 1.0.4 | 1.000+ | Recuperado | [GitHub](https://github.com/carlosmr-dev/change-wp-empty-trash-time) |
+| [Disable Trash](https://wordpress.org/plugins/disable-trash/) | 1.0.4 | 60+ | Recuperado | [GitHub](https://github.com/carlosmr-dev/disable-trash) |
+| [Disable WP Revisions](https://wordpress.org/plugins/disable-wp-revisions/) | 1.0.0 | 300+ | Recuperado | [GitHub](https://github.com/carlosmr-dev/disable-wp-revisions) |
+| [Limit Revisions](https://wordpress.org/plugins/limit-revisions/) | 1.0.0 | 1.000+ | Recuperado | [GitHub](https://github.com/carlosmr-dev/limit-revisions) |
+| [Remove Web Field From Comments Form](https://wordpress.org/plugins/remove-web-field-from-comments-form/) | 1.0.1 | 200+ | Recuperado | [GitHub](https://github.com/carlosmr-dev/remove-web-field-from-comments-form) |
+| [Show User ID](https://wordpress.org/plugins/show-user-id/) | 1.0.0 | 700+ | Recuperado | [GitHub](https://github.com/carlosmr-dev/show-user-id) |
+| [Show User Password](https://wordpress.org/plugins/show-user-password/) | 1.0.0 | 100+ | Recuperado | [GitHub](https://github.com/carlosmr-dev/show-user-password) |
+| [Show User Registration Date](https://wordpress.org/plugins/show-user-registration-date/) | 1.0.0 | 800+ | Recuperado | [GitHub](https://github.com/carlosmr-dev/show-user-registration-date) |
 
 Fuente: fichas públicas consultadas en Chrome el 17/12/2026. Suma de mínimos publicados: **4.260**, no usuarios únicos ni cifra exacta de sitios. Las cifras del perfil estaban desactualizadas frente a las fichas individuales; se han utilizado estas últimas. Descargas y sitios activos son métricas diferentes. No se han recuperado todavía las descargas acumuladas.
 
@@ -33,7 +37,7 @@ No mover estas carpetas mientras GitHub Desktop las tenga registradas. Si se cam
 ## Próximos pasos
 
 1. Recuperación completada: nueve ZIP originales y archivos extraídos verificados mediante SHA-256.
-2. Vinculación completada: nueve repositorios públicos bajo `neothegod1996` y todas las carpetas registradas en GitHub Desktop.
+2. Vinculación completada: nueve repositorios públicos bajo `carlosmr-dev` y todas las carpetas registradas en GitHub Desktop.
 3. Auditoría y correcciones preparadas en nueve ramas de mantenimiento: consultar maintenance/RESULTADO.md.
 4. Superadas 208 comprobaciones funcionales en WordPress Playground; completar los controles de publicación pendientes.
 5. Priorizar un primer relanzamiento según utilidad, incidencias y adopción.
@@ -52,7 +56,7 @@ GitHub se utilizará para desarrollo. Las versiones de WordPress.org se publicar
 
 ## Publicación completada
 
-17/12/2026: nueve Plugin Check sin errores y nueve versiones nuevas verificadas en sus fichas de WordPress.org. [Ejecución correcta](https://github.com/neothegod1996/wordpress-plugins-portfolio/actions/runs/50087743851). Detalles en [PUBLICACION.md](maintenance/PUBLICACION.md).
+17/12/2026: nueve Plugin Check sin errores y nueve versiones nuevas verificadas en sus fichas de WordPress.org. [Ejecución correcta](https://github.com/carlosmr-dev/wordpress-plugins-portfolio/actions/runs/50087743851). Detalles en [PUBLICACION.md](maintenance/PUBLICACION.md).
 
 ## Nuevos plugins en desarrollo
 

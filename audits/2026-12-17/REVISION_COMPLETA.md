@@ -18,7 +18,7 @@ P1: resolver antes de relanzar; P2: primera actualización; P3: robustez, manten
 
 ### A01 · P1 · Exposición de hashes en Show User Password
 
-[show-user-password.php:23](https://github.com/neothegod1996/show-user-password/blob/main/show-user-password.php#L23) devuelve directamente `$user->user_pass` a una columna de usuarios, sin autorización adicional específica. No son contraseñas en claro ni una ruta anónima: la exposición se produce dentro del acceso a la tabla de usuarios. Aun así, envía al navegador información que facilita ataques fuera de línea y no es necesaria para administrar usuarios.
+[show-user-password.php:23](https://github.com/carlosmr-dev/show-user-password/blob/main/show-user-password.php#L23) devuelve directamente `$user->user_pass` a una columna de usuarios, sin autorización adicional específica. No son contraseñas en claro ni una ruta anónima: la exposición se produce dentro del acceso a la tabla de usuarios. Aun así, envía al navegador información que facilita ataques fuera de línea y no es necesaria para administrar usuarios.
 
 «MD5 Password» también es una denominación incorrecta: desde WordPress 6.8 el valor predeterminado es bcrypt, y pueden coexistir hashes anteriores. No se usaron usuarios ni hashes reales en esta revisión.
 
@@ -26,13 +26,13 @@ P1: resolver antes de relanzar; P2: primera actualización; P3: robustez, manten
 
 ### A02 · P1 · Un valor inválido puede desactivar la papelera
 
-[change-wp-empty-trash-time.php:32](https://github.com/neothegod1996/change-wp-empty-trash-time/blob/main/change-wp-empty-trash-time.php#L32) aplica `absint()` sin validar contenido y después define `EMPTY_TRASH_DAYS`. Vacío o texto no numérico puede convertirse en cero. En WordPress, cero desactiva la papelera y el siguiente borrado puede ser permanente. Es una deducción del código y del núcleo consultado, pendiente de reproducir en un sitio aislado; el ajuste es administrativo.
+[change-wp-empty-trash-time.php:32](https://github.com/carlosmr-dev/change-wp-empty-trash-time/blob/main/change-wp-empty-trash-time.php#L32) aplica `absint()` sin validar contenido y después define `EMPTY_TRASH_DAYS`. Vacío o texto no numérico puede convertirse en cero. En WordPress, cero desactiva la papelera y el siguiente borrado puede ser permanente. Es una deducción del código y del núcleo consultado, pendiente de reproducir en un sitio aislado; el ajuste es administrativo.
 
 **Acción:** cero solo como elección explícita y explicada; rechazar vacío, texto, arrays y valores fuera de rango conservando el ajuste anterior. Mostrar errores de validación.
 
 ### A03 · P2 · Opciones inexistentes y entradas incompletas
 
-Los cuatro plugins con ajustes leen `$settings['one']` sin normalizar el resultado de `get_option()`. Afecta a [Autosave:25](https://github.com/neothegod1996/change-autosave-interval/blob/main/change-autosave-interval.php#L25), [Empty Trash:25](https://github.com/neothegod1996/change-wp-empty-trash-time/blob/main/change-wp-empty-trash-time.php#L25), [Limit Revisions:25](https://github.com/neothegod1996/limit-revisions/blob/main/limit-wordpress-revisions.php#L25) y [Remove Web Field:55](https://github.com/neothegod1996/remove-web-field-from-comments-form/blob/main/remove-web-field-from-comments-form.php#L55).
+Los cuatro plugins con ajustes leen `$settings['one']` sin normalizar el resultado de `get_option()`. Afecta a [Autosave:25](https://github.com/carlosmr-dev/change-autosave-interval/blob/main/change-autosave-interval.php#L25), [Empty Trash:25](https://github.com/carlosmr-dev/change-wp-empty-trash-time/blob/main/change-wp-empty-trash-time.php#L25), [Limit Revisions:25](https://github.com/carlosmr-dev/limit-revisions/blob/main/limit-wordpress-revisions.php#L25) y [Remove Web Field:55](https://github.com/carlosmr-dev/remove-web-field-from-comments-form/blob/main/remove-web-field-from-comments-form.php#L55).
 
 En una instalación limpia, la opción puede no existir. El plugin de comentarios hace esa lectura durante `plugins_loaded`, también en peticiones públicas. Los saneadores leen `$input['one']` sin comprobarlo; una casilla desmarcada normalmente no envía ese campo. Pueden aparecer avisos de clave/tipo y conversiones implícitas que hay que corregir. No se clasifica como fallo fatal universal.
 

@@ -22,6 +22,6 @@ Los diez plugins son borradores locales, no publicados ni enviados a revisión. 
 
 ## Repositorios GitHub
 
-Los diez plugins están publicados en repositorios independientes de neothegod1996 y registrados en GitHub Desktop. Se han verificado las diez ramas main remotas frente a sus commits locales; no hay cambios locales pendientes. Ver github-publication.json. WordPress.org sigue pendiente.
+Los diez plugins están publicados en repositorios independientes de carlosmr-dev y registrados en GitHub Desktop. Se han verificado las diez ramas main remotas frente a sus commits locales; no hay cambios locales pendientes. Ver github-publication.json. WordPress.org sigue pendiente.
 
 Al preparar Git solo se normalizaron espacios en blanco y finales de archivo de algunas plantillas; no hubo cambios de comportamiento respecto a las 81 comprobaciones registradas. El escenario reproducible se actualizó con esos mismos bytes.

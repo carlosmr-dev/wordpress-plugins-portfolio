@@ -5,8 +5,8 @@
 - Nueve plugins recuperados de los ZIP oficiales descargados desde WordPress.org.
 - Nueve repositorios públicos vinculados y sincronizados con GitHub.
 - Las nueve carpetas y el catálogo están registrados en GitHub Desktop.
-- Cuenta GitHub utilizada: neothegod1996.
-- Catálogo público: https://github.com/neothegod1996/wordpress-plugins-portfolio
+- Cuenta GitHub utilizada: carlosmr-dev.
+- Catálogo público: https://github.com/carlosmr-dev/wordpress-plugins-portfolio
 - Código original preservado en commits independientes de la documentación.
 - Verificados mediante SHA-256 los 52 archivos originales extraídos de los nueve ZIP.
 - Los ZIP originales y manifest.json se conservan en la carpeta hermana originals. SOURCE_VERIFICATION.json contiene sus hashes.
@@ -14,15 +14,15 @@
 
 ## Repositorios
 
-- https://github.com/neothegod1996/change-autosave-interval
-- https://github.com/neothegod1996/change-wp-empty-trash-time
-- https://github.com/neothegod1996/disable-trash
-- https://github.com/neothegod1996/disable-wp-revisions
-- https://github.com/neothegod1996/limit-revisions
-- https://github.com/neothegod1996/remove-web-field-from-comments-form
-- https://github.com/neothegod1996/show-user-id
-- https://github.com/neothegod1996/show-user-password
-- https://github.com/neothegod1996/show-user-registration-date
+- https://github.com/carlosmr-dev/change-autosave-interval
+- https://github.com/carlosmr-dev/change-wp-empty-trash-time
+- https://github.com/carlosmr-dev/disable-trash
+- https://github.com/carlosmr-dev/disable-wp-revisions
+- https://github.com/carlosmr-dev/limit-revisions
+- https://github.com/carlosmr-dev/remove-web-field-from-comments-form
+- https://github.com/carlosmr-dev/show-user-id
+- https://github.com/carlosmr-dev/show-user-password
+- https://github.com/carlosmr-dev/show-user-registration-date
 
 ## Ubicación local
 

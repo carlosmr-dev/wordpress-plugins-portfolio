@@ -22,15 +22,15 @@ El propietario ha indicado expresamente que desea conservar la función que mues
 
 | Plugin | Versión candidata | Cambios |
 | --- | --- | --- |
-| Change Autosave Interval | 1.0.2 | [Comparar](https://github.com/neothegod1996/change-autosave-interval/compare/main...fix/maintenance-2026-12) |
-| Change Empty Trash Time | 1.0.5 | [Comparar](https://github.com/neothegod1996/change-wp-empty-trash-time/compare/main...fix/maintenance-2026-12) |
-| Disable Trash | 1.0.5 | [Comparar](https://github.com/neothegod1996/disable-trash/compare/main...fix/maintenance-2026-12) |
-| Disable WP Revisions | 1.0.1 | [Comparar](https://github.com/neothegod1996/disable-wp-revisions/compare/main...fix/maintenance-2026-12) |
-| Limit Revisions | 1.0.1 | [Comparar](https://github.com/neothegod1996/limit-revisions/compare/main...fix/maintenance-2026-12) |
-| Remove Web Field From Comments Form | 1.0.2 | [Comparar](https://github.com/neothegod1996/remove-web-field-from-comments-form/compare/main...fix/maintenance-2026-12) |
-| Show User ID | 1.0.1 | [Comparar](https://github.com/neothegod1996/show-user-id/compare/main...fix/maintenance-2026-12) |
-| Show User Registration Date | 1.0.1 | [Comparar](https://github.com/neothegod1996/show-user-registration-date/compare/main...fix/maintenance-2026-12) |
-| Show User Password | 1.0.1 | [Comparar](https://github.com/neothegod1996/show-user-password/compare/main...fix/maintenance-2026-12) |
+| Change Autosave Interval | 1.0.2 | [Comparar](https://github.com/carlosmr-dev/change-autosave-interval/compare/main...fix/maintenance-2026-12) |
+| Change Empty Trash Time | 1.0.5 | [Comparar](https://github.com/carlosmr-dev/change-wp-empty-trash-time/compare/main...fix/maintenance-2026-12) |
+| Disable Trash | 1.0.5 | [Comparar](https://github.com/carlosmr-dev/disable-trash/compare/main...fix/maintenance-2026-12) |
+| Disable WP Revisions | 1.0.1 | [Comparar](https://github.com/carlosmr-dev/disable-wp-revisions/compare/main...fix/maintenance-2026-12) |
+| Limit Revisions | 1.0.1 | [Comparar](https://github.com/carlosmr-dev/limit-revisions/compare/main...fix/maintenance-2026-12) |
+| Remove Web Field From Comments Form | 1.0.2 | [Comparar](https://github.com/carlosmr-dev/remove-web-field-from-comments-form/compare/main...fix/maintenance-2026-12) |
+| Show User ID | 1.0.1 | [Comparar](https://github.com/carlosmr-dev/show-user-id/compare/main...fix/maintenance-2026-12) |
+| Show User Registration Date | 1.0.1 | [Comparar](https://github.com/carlosmr-dev/show-user-registration-date/compare/main...fix/maintenance-2026-12) |
+| Show User Password | 1.0.1 | [Comparar](https://github.com/carlosmr-dev/show-user-password/compare/main...fix/maintenance-2026-12) |
 
 ## Validación ejecutada
 
