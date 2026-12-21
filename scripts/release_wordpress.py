@@ -31,8 +31,7 @@ def build(source_root, output):
         slug = item['slug']
         source = source_root / slug
         if not source.exists():
-            command(['git', 'clone', '--no-checkout', '--depth=1',
-                     '--branch=fix/maintenance-2026-12',
+            command(['git', 'clone', '--no-checkout', '--single-branch', '--branch=main',
                      'https://github.com/carlosmr-dev/' + slug + '.git', str(source)])
             command(['git', '-C', str(source), 'checkout', '--detach', item['commit']])
         head = command(['git', '-C', str(source), 'rev-parse', 'HEAD'], capture_output=True).stdout.strip()
