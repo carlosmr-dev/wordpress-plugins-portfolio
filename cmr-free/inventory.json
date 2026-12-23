@@ -5,106 +5,106 @@
     {
       "name": "Simple Course Catalog",
       "slug": "simple-course-catalog",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "github_url": "https://github.com/carlosmr-dev/simple-course-catalog",
-      "commit": "24ce11259a5486628e86a023f1f590bc68209446",
-      "zip_sha256": "142dc469d559b315da0a189b618e52e9122caebf1ed46094248f3c01113c9bd1"
+      "commit": "1e543e35c6dbef71e5cdd2f102cdd0c8563f256a",
+      "zip_sha256": "7243d9cd1e066709548ad8a38ee87952d0c3775484b06c8aa761ab4c8f40eac5"
     },
     {
       "name": "Frontend & Backend CSS",
       "slug": "frontend-backend-css",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "github_url": "https://github.com/carlosmr-dev/frontend-backend-css",
-      "commit": "f4c28e8b5b058a0a58aaa71d4952fcf01ccbd8f3",
-      "zip_sha256": "09869bbd9ee69fa931bbb0a6f5f915917e3f11b39e769ecd8e86c60a54044b46"
+      "commit": "38eb9a173df5864d5074018846eab36ce1549314",
+      "zip_sha256": "e7b6aa33f5f9c608bd7b2523aa3ce0302a5e878db21a80d3bc5aa9f830f52a50"
     },
     {
       "name": "Simple Podcast Importer",
       "slug": "simple-podcast-importer",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "github_url": "https://github.com/carlosmr-dev/simple-podcast-importer",
-      "commit": "eb889df362deb3d03bf883af017fcd1e75761f27",
-      "zip_sha256": "941b7c723ea095411003ab6864f419cb8aca5819cea8f08ff3ad77b0692a03ea"
+      "commit": "0b006529647a28de52edca4e5024687ac4c33624",
+      "zip_sha256": "82d1286b05b6d60e0a6b4f5a2880388a46c53663d51257d7504dcba24b41a1a3"
     },
     {
       "name": "Basic Event Calendar",
       "slug": "basic-event-calendar",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "github_url": "https://github.com/carlosmr-dev/basic-event-calendar",
-      "commit": "c04a3b18be27c8481fd7426cc2ad542cce2c363d",
-      "zip_sha256": "042e6c31bdaaa82ede054968e66b6d8ac1d5adafe95bfdfbfe5c786346efd9fa"
+      "commit": "5e0524ef032fe05c4e125154712235957df1fde2",
+      "zip_sha256": "1a34b6e484ad0e332ab694a7f92adf16648cd39d31ca8cfe99a23e53558bff98"
     },
     {
       "name": "Simple FAQ Accordion",
       "slug": "simple-faq-accordion",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "github_url": "https://github.com/carlosmr-dev/simple-faq-accordion",
-      "commit": "87c4e47e2f04e5dc7bf94598a710698b2c25b82e",
-      "zip_sha256": "3ff3bd74587aad865383e797000d49a0c82b4d3399a3a9165ac4842e8d18d268"
+      "commit": "91ed5619caed94f8cea94bb87c75a665fac1edcb",
+      "zip_sha256": "212a7aa574de83f0405bc75706ae757a71ad4372918ff173a88fd99ffb837ee7"
     },
     {
       "name": "Legal Text Fields",
       "slug": "legal-text-fields",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "github_url": "https://github.com/carlosmr-dev/legal-text-fields",
-      "commit": "6c4310c3a90a2a7ccbe9421e3ab482437153ad4e",
-      "zip_sha256": "c9010c737e7a65540d2210b87004d24ae44713d69606d5a37fd42d538b911ed5"
+      "commit": "df16bdcfb2611f76de8fed7992055ccbb0012ccd",
+      "zip_sha256": "0cab778ed97a9de4acaa4004fe20f10189bbe1402f0ae8a08ba4b437b0798fcb"
     },
     {
       "name": "Lesson Progress Tracker",
       "slug": "lesson-progress-tracker",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "github_url": "https://github.com/carlosmr-dev/lesson-progress-tracker",
-      "commit": "e227ffcfaffef6707b8fe062cff6ef79a1a08447",
-      "zip_sha256": "ecc56c682eaf68f380cd6c31f248de90f5854a1b6e1b8132aa3d3692edf7982b"
+      "commit": "e75c2085c258e88933e8148df409436f975e8f26",
+      "zip_sha256": "082e26690617e97ff020e2c30a77acb3ec8289d90053caf4cc79cb5690b538ba"
     },
     {
       "name": "Simple Local Directory",
       "slug": "simple-local-directory",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "github_url": "https://github.com/carlosmr-dev/simple-local-directory",
-      "commit": "89d85b0589bfb727423266e0df47af0204ff3dd8",
-      "zip_sha256": "d458c8c35660303ebaa681739130c98230f111923c7535f57555a4636157b25c"
+      "commit": "fcb84cffc4e36cb5930339f5d07e1c93c4541403",
+      "zip_sha256": "9b96242ed7f71e2c57099503bcafc73a8bfb0d6ba51ed4a367bf87f85169ec1d"
     },
     {
       "name": "Members Only Shortcodes",
       "slug": "members-only-shortcodes",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "github_url": "https://github.com/carlosmr-dev/members-only-shortcodes",
-      "commit": "c3e5eb89f80c6f0792b1624fc75016e26a985b9f",
-      "zip_sha256": "19e02ffa480627b453f475f2eb3b2128cc5899d5340057cdfd4f38b4ae52e388"
+      "commit": "42519baef98ec36bcf32293d0a0b8877fc166582",
+      "zip_sha256": "675ed6a6c145b769e65a941bdd5bb1744ebdd754bc2b107eaabf03b4d187aa16"
     },
     {
       "name": "Simple Login Modal",
       "slug": "simple-login-modal",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "github_url": "https://github.com/carlosmr-dev/simple-login-modal",
-      "commit": "69ad288a03b8fcfd4ce778b23b596d932f3a901c",
-      "zip_sha256": "27f6d9aaeb46fb6f9c35ffcd45ac448baf18c81485ded04ea75926ab1263059c"
+      "commit": "a15bd1142cacbdcd0b0e65b7ecb715800dcd77d4",
+      "zip_sha256": "6e0bf5a97a0d56378252db9d578f90f446fa5251a1f773f24956862a5ca7c83c"
     },
     {
       "name": "Page Script Inserter",
       "slug": "page-script-inserter",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "github_url": "https://github.com/carlosmr-dev/page-script-inserter",
-      "commit": "53bf2cc5fc7cf2bc89249f376ef29932a7449982",
-      "zip_sha256": "e350bbfd6d3f3770551960dda64d203a2756baf8d5c0b49d91327a912a378352"
+      "commit": "4a617ad2c0d40d4cf94e419d852bac8934592f9b",
+      "zip_sha256": "c5d4f2a7bc1dacd198910d18caccb76f1e1b3ed532686df75b1392375c89f5ad"
     },
     {
       "name": "Simple Project Portfolio",
       "slug": "simple-project-portfolio",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "github_url": "https://github.com/carlosmr-dev/simple-project-portfolio",
-      "commit": "91dccd55d072e2f17ba90d5ae176a4e4e15dfca0",
-      "zip_sha256": "2223947793c312edece41016897451bbb5d2267bf73da531ec440c1b499fa2ec"
+      "commit": "c9bf88a8547519708d2b3e3bd5229a72b6c3acef",
+      "zip_sha256": "ed2ca0f6eff666b67fdd3d91e82ebf47f5f7bc79f4391ed3a3220b0b07615e0e"
     },
     {
       "name": "Font & Icon Loader",
       "slug": "font-icon-loader",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "github_url": "https://github.com/carlosmr-dev/font-icon-loader",
-      "commit": "60d6852320563ac06bf91af69b9ef612e1af9c6f",
-      "zip_sha256": "be8c6d42b460a8288622a028e4ebc2e46343f91a5ae4dd19b81d374f6ae3f89d"
+      "commit": "fe3085a056d262d88088c96cc2e95ef00026c7d6",
+      "zip_sha256": "9f3234ee7b938749495f5ff1db19ec36aba72d52902d48e03aa60e6d4c8b9f91"
     }
   ]
 }

@@ -6,31 +6,31 @@ Código: un repositorio independiente por plugin. Este repositorio contiene el i
 
 ## Plugins gratuitos · 23 de diciembre de 2026
 
-La colección reúne 32 plugins en repositorios públicos independientes. Los nueve con ficha en WordPress.org se registran en [plugins.json](plugins.json), los diez borradores anteriores en [new-plugins](new-plugins/README.md) y las trece candidatas 1.0.0 en este apartado.
+La colección reúne 32 plugins en repositorios públicos independientes. Los nueve con ficha en WordPress.org se registran en [plugins.json](plugins.json), los diez borradores anteriores en [new-plugins](new-plugins/README.md) y las trece candidatas 1.0.1 en este apartado.
 
 | Plugin | Función | Código revisado |
 | --- | --- | --- |
-| [Simple Course Catalog](https://github.com/carlosmr-dev/simple-course-catalog) | Catálogo de cursos con temario e inscripción | [24ce1125](https://github.com/carlosmr-dev/simple-course-catalog/commit/24ce11259a5486628e86a023f1f590bc68209446) |
-| [Frontend & Backend CSS](https://github.com/carlosmr-dev/frontend-backend-css) | CSS independiente para web y administración | [f4c28e8b](https://github.com/carlosmr-dev/frontend-backend-css/commit/f4c28e8b5b058a0a58aaa71d4952fcf01ccbd8f3) |
-| [Simple Podcast Importer](https://github.com/carlosmr-dev/simple-podcast-importer) | Importación de episodios RSS y reproductor | [eb889df3](https://github.com/carlosmr-dev/simple-podcast-importer/commit/eb889df362deb3d03bf883af017fcd1e75761f27) |
-| [Basic Event Calendar](https://github.com/carlosmr-dev/basic-event-calendar) | Agenda y calendario mensual de eventos | [c04a3b18](https://github.com/carlosmr-dev/basic-event-calendar/commit/c04a3b18be27c8481fd7426cc2ad542cce2c363d) |
-| [Simple FAQ Accordion](https://github.com/carlosmr-dev/simple-faq-accordion) | Preguntas frecuentes agrupadas | [87c4e47e](https://github.com/carlosmr-dev/simple-faq-accordion/commit/87c4e47e2f04e5dc7bf94598a710698b2c25b82e) |
-| [Legal Text Fields](https://github.com/carlosmr-dev/legal-text-fields) | Datos del titular reutilizables con shortcodes | [6c4310c3](https://github.com/carlosmr-dev/legal-text-fields/commit/6c4310c3a90a2a7ccbe9421e3ab482437153ad4e) |
-| [Lesson Progress Tracker](https://github.com/carlosmr-dev/lesson-progress-tracker) | Lecciones con seguimiento del progreso | [e227ffcf](https://github.com/carlosmr-dev/lesson-progress-tracker/commit/e227ffcfaffef6707b8fe062cff6ef79a1a08447) |
-| [Simple Local Directory](https://github.com/carlosmr-dev/simple-local-directory) | Directorio filtrable por categoría y localidad | [89d85b05](https://github.com/carlosmr-dev/simple-local-directory/commit/89d85b0589bfb727423266e0df47af0204ff3dd8) |
-| [Members Only Shortcodes](https://github.com/carlosmr-dev/members-only-shortcodes) | Contenido para miembros por rol | [c3e5eb89](https://github.com/carlosmr-dev/members-only-shortcodes/commit/c3e5eb89f80c6f0792b1624fc75016e26a985b9f) |
-| [Simple Login Modal](https://github.com/carlosmr-dev/simple-login-modal) | Acceso en ventana modal | [69ad288a](https://github.com/carlosmr-dev/simple-login-modal/commit/69ad288a03b8fcfd4ce778b23b596d932f3a901c) |
-| [Page Script Inserter](https://github.com/carlosmr-dev/page-script-inserter) | Fragmentos en cabecera y pie por página | [53bf2cc5](https://github.com/carlosmr-dev/page-script-inserter/commit/53bf2cc5fc7cf2bc89249f376ef29932a7449982) |
-| [Simple Project Portfolio](https://github.com/carlosmr-dev/simple-project-portfolio) | Portfolio de proyectos y resultados | [91dccd55](https://github.com/carlosmr-dev/simple-project-portfolio/commit/91dccd55d072e2f17ba90d5ae176a4e4e15dfca0) |
-| [Font & Icon Loader](https://github.com/carlosmr-dev/font-icon-loader) | Tipografías e iconos con versión seleccionable | [60d68523](https://github.com/carlosmr-dev/font-icon-loader/commit/60d6852320563ac06bf91af69b9ef612e1af9c6f) |
+| [Simple Course Catalog](https://github.com/carlosmr-dev/simple-course-catalog) | Catálogo de cursos con temario e inscripción | [1e543e35](https://github.com/carlosmr-dev/simple-course-catalog/commit/1e543e35c6dbef71e5cdd2f102cdd0c8563f256a) |
+| [Frontend & Backend CSS](https://github.com/carlosmr-dev/frontend-backend-css) | CSS independiente para web y administración | [38eb9a17](https://github.com/carlosmr-dev/frontend-backend-css/commit/38eb9a173df5864d5074018846eab36ce1549314) |
+| [Simple Podcast Importer](https://github.com/carlosmr-dev/simple-podcast-importer) | Importación de episodios RSS y reproductor | [0b006529](https://github.com/carlosmr-dev/simple-podcast-importer/commit/0b006529647a28de52edca4e5024687ac4c33624) |
+| [Basic Event Calendar](https://github.com/carlosmr-dev/basic-event-calendar) | Agenda y calendario mensual de eventos | [5e0524ef](https://github.com/carlosmr-dev/basic-event-calendar/commit/5e0524ef032fe05c4e125154712235957df1fde2) |
+| [Simple FAQ Accordion](https://github.com/carlosmr-dev/simple-faq-accordion) | Preguntas frecuentes agrupadas | [91ed5619](https://github.com/carlosmr-dev/simple-faq-accordion/commit/91ed5619caed94f8cea94bb87c75a665fac1edcb) |
+| [Legal Text Fields](https://github.com/carlosmr-dev/legal-text-fields) | Datos del titular reutilizables con shortcodes | [df16bdcf](https://github.com/carlosmr-dev/legal-text-fields/commit/df16bdcfb2611f76de8fed7992055ccbb0012ccd) |
+| [Lesson Progress Tracker](https://github.com/carlosmr-dev/lesson-progress-tracker) | Lecciones con seguimiento del progreso | [e75c2085](https://github.com/carlosmr-dev/lesson-progress-tracker/commit/e75c2085c258e88933e8148df409436f975e8f26) |
+| [Simple Local Directory](https://github.com/carlosmr-dev/simple-local-directory) | Directorio filtrable por categoría y localidad | [fcb84cff](https://github.com/carlosmr-dev/simple-local-directory/commit/fcb84cffc4e36cb5930339f5d07e1c93c4541403) |
+| [Members Only Shortcodes](https://github.com/carlosmr-dev/members-only-shortcodes) | Contenido para miembros por rol | [42519bae](https://github.com/carlosmr-dev/members-only-shortcodes/commit/42519baef98ec36bcf32293d0a0b8877fc166582) |
+| [Simple Login Modal](https://github.com/carlosmr-dev/simple-login-modal) | Acceso en ventana modal | [a15bd114](https://github.com/carlosmr-dev/simple-login-modal/commit/a15bd1142cacbdcd0b0e65b7ecb715800dcd77d4) |
+| [Page Script Inserter](https://github.com/carlosmr-dev/page-script-inserter) | Fragmentos en cabecera y pie por página | [4a617ad2](https://github.com/carlosmr-dev/page-script-inserter/commit/4a617ad2c0d40d4cf94e419d852bac8934592f9b) |
+| [Simple Project Portfolio](https://github.com/carlosmr-dev/simple-project-portfolio) | Portfolio de proyectos y resultados | [c9bf88a8](https://github.com/carlosmr-dev/simple-project-portfolio/commit/c9bf88a8547519708d2b3e3bd5229a72b6c3acef) |
+| [Font & Icon Loader](https://github.com/carlosmr-dev/font-icon-loader) | Tipografías e iconos con versión seleccionable | [fe3085a0](https://github.com/carlosmr-dev/font-icon-loader/commit/fe3085a056d262d88088c96cc2e95ef00026c7d6) |
 
 [Inventario de plugins gratuitos y huellas SHA-256 de los ZIP de entrega](cmr-free/inventory.json). Los enlaces apuntan a GitHub. La publicación en WordPress.org requiere una revisión independiente para cada plugin.
 
 ### Validación de plugins gratuitos
 
-Con los nombres definitivos se probó cada ZIP por separado y se repitieron las 46 comprobaciones conjuntas en WordPress 7.2 con PHP 7.4 y 8.2. Se conservan los shortcodes y los datos de las versiones anteriores. Plugin Check 2.2.0 registró cero errores y 54 avisos entre los trece paquetes. Los avisos se refieren a filtros de lectura, carga de traducciones locales, consultas y una constante de caché.
+La versión 1.0.1 superó 365 comprobaciones funcionales en cinco combinaciones de WordPress y PHP. También se probó cada ZIP por separado. Plugin Check 2.2.0 registró cero errores y 11 avisos entre los trece paquetes, frente a los 54 avisos anteriores. Diez corresponden a consultas de taxonomías o metadatos y uno a la constante de caché DONOTCACHEPAGE.
 
-Antes del cambio de nombres, en Chrome se probó la interfaz a 375 y 1440 píxeles. En el recorrido con doble factor se completó el acceso y se observó una excepción de transición en la pantalla de inicio de sesión que también se reprodujo sin estos plugins. No se declara compatibilidad completa con multisitio.
+En Chrome se probó la interfaz de la 1.0.1 a 375 y 1440 píxeles. En esta versión no se repitieron las pruebas con doble factor ni WP Super Cache. No se declara compatibilidad completa con multisitio.
 
 ## Mantenimiento
 
