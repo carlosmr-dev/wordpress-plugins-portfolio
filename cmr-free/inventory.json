@@ -3,108 +3,108 @@
   "source": "Public GitHub main branches and local release ZIPs",
   "plugins": [
     {
-      "name": "CMR Course Catalog",
-      "slug": "cmr-course",
+      "name": "Simple Course Catalog",
+      "slug": "simple-course-catalog",
       "version": "1.0.0",
-      "github_url": "https://github.com/carlosmr-dev/cmr-course",
-      "commit": "8f696444b1274770ad9a47dbc4e5a21af3745b50",
-      "zip_sha256": "b022da3be374abda3399c2b32ab0534fe87fe31f55c68630978f78f76da937c7"
+      "github_url": "https://github.com/carlosmr-dev/simple-course-catalog",
+      "commit": "24ce11259a5486628e86a023f1f590bc68209446",
+      "zip_sha256": "142dc469d559b315da0a189b618e52e9122caebf1ed46094248f3c01113c9bd1"
     },
     {
-      "name": "CMR Dual CSS",
-      "slug": "cmr-dual-css",
+      "name": "Frontend & Backend CSS",
+      "slug": "frontend-backend-css",
       "version": "1.0.0",
-      "github_url": "https://github.com/carlosmr-dev/cmr-dual-css",
-      "commit": "a57cd82d09ef849c1286e2bff6b3924780189944",
-      "zip_sha256": "0cae6591a417b29e68eabaaae1dffa0f6c511609d3814d3e5d8ff8794b31d867"
+      "github_url": "https://github.com/carlosmr-dev/frontend-backend-css",
+      "commit": "f4c28e8b5b058a0a58aaa71d4952fcf01ccbd8f3",
+      "zip_sha256": "09869bbd9ee69fa931bbb0a6f5f915917e3f11b39e769ecd8e86c60a54044b46"
     },
     {
-      "name": "CMR Podcast",
-      "slug": "cmr-episode",
+      "name": "Simple Podcast Importer",
+      "slug": "simple-podcast-importer",
       "version": "1.0.0",
-      "github_url": "https://github.com/carlosmr-dev/cmr-episode",
-      "commit": "3017ea8fbc66f34eeeb8ca6931fe2ee32d4732d3",
-      "zip_sha256": "78e8f8b818cb62547c98ce322c05e3ba88f06c5063f5e08883a2f281473bfc1b"
+      "github_url": "https://github.com/carlosmr-dev/simple-podcast-importer",
+      "commit": "eb889df362deb3d03bf883af017fcd1e75761f27",
+      "zip_sha256": "941b7c723ea095411003ab6864f419cb8aca5819cea8f08ff3ad77b0692a03ea"
     },
     {
-      "name": "CMR Events Calendar",
-      "slug": "cmr-event",
+      "name": "Basic Event Calendar",
+      "slug": "basic-event-calendar",
       "version": "1.0.0",
-      "github_url": "https://github.com/carlosmr-dev/cmr-event",
-      "commit": "738968a424a2dbc4982288b09fb1646e49fe9837",
-      "zip_sha256": "a2fe70b4d1a377c13b9b6a5045a3fc7847b11b6eebde3076ea63679e67ac42a3"
+      "github_url": "https://github.com/carlosmr-dev/basic-event-calendar",
+      "commit": "c04a3b18be27c8481fd7426cc2ad542cce2c363d",
+      "zip_sha256": "042e6c31bdaaa82ede054968e66b6d8ac1d5adafe95bfdfbfe5c786346efd9fa"
     },
     {
-      "name": "CMR FAQ",
-      "slug": "cmr-faq",
+      "name": "Simple FAQ Accordion",
+      "slug": "simple-faq-accordion",
       "version": "1.0.0",
-      "github_url": "https://github.com/carlosmr-dev/cmr-faq",
-      "commit": "52e680b4a24e99441a05d3b2a1ab2fe4b83f7296",
-      "zip_sha256": "7f391960eaa5cc0c6130274a05fc78b2e8eac9455ca04928017d3f0eb40f0391"
+      "github_url": "https://github.com/carlosmr-dev/simple-faq-accordion",
+      "commit": "87c4e47e2f04e5dc7bf94598a710698b2c25b82e",
+      "zip_sha256": "3ff3bd74587aad865383e797000d49a0c82b4d3399a3a9165ac4842e8d18d268"
     },
     {
-      "name": "CMR Legal Fields",
-      "slug": "cmr-legal-fields",
+      "name": "Legal Text Fields",
+      "slug": "legal-text-fields",
       "version": "1.0.0",
-      "github_url": "https://github.com/carlosmr-dev/cmr-legal-fields",
-      "commit": "70bcb3dc9edcab68eb783f3829648cbedcc16175",
-      "zip_sha256": "f822ce6f749679b92d593d5628f127bd1a6aa6ccacd97472679dbd17d5a7d3bc"
+      "github_url": "https://github.com/carlosmr-dev/legal-text-fields",
+      "commit": "6c4310c3a90a2a7ccbe9421e3ab482437153ad4e",
+      "zip_sha256": "c9010c737e7a65540d2210b87004d24ae44713d69606d5a37fd42d538b911ed5"
     },
     {
-      "name": "CMR Academy",
-      "slug": "cmr-lesson",
+      "name": "Lesson Progress Tracker",
+      "slug": "lesson-progress-tracker",
       "version": "1.0.0",
-      "github_url": "https://github.com/carlosmr-dev/cmr-lesson",
-      "commit": "77fc6a7b8352e2211e7181e15c9c18656d337012",
-      "zip_sha256": "2b896655f8715b854c50e1305f224ead2c12160d5bf629263ebec1449c6c5faf"
+      "github_url": "https://github.com/carlosmr-dev/lesson-progress-tracker",
+      "commit": "e227ffcfaffef6707b8fe062cff6ef79a1a08447",
+      "zip_sha256": "ecc56c682eaf68f380cd6c31f248de90f5854a1b6e1b8132aa3d3692edf7982b"
     },
     {
-      "name": "CMR Directory",
-      "slug": "cmr-listing",
+      "name": "Simple Local Directory",
+      "slug": "simple-local-directory",
       "version": "1.0.0",
-      "github_url": "https://github.com/carlosmr-dev/cmr-listing",
-      "commit": "bdeff7f41e519f74b25e76e180e562b86e00125a",
-      "zip_sha256": "c810fb00675925e7d0f2970daf2b8e6bb87f94a65be9614c89cacbd2a97913d9"
+      "github_url": "https://github.com/carlosmr-dev/simple-local-directory",
+      "commit": "89d85b0589bfb727423266e0df47af0204ff3dd8",
+      "zip_sha256": "d458c8c35660303ebaa681739130c98230f111923c7535f57555a4636157b25c"
     },
     {
-      "name": "CMR Members Content",
-      "slug": "cmr-members",
+      "name": "Members Only Shortcodes",
+      "slug": "members-only-shortcodes",
       "version": "1.0.0",
-      "github_url": "https://github.com/carlosmr-dev/cmr-members",
-      "commit": "d6f5c962797a3265f2052561bb1911466c1a3113",
-      "zip_sha256": "853ddd96cb4a8fa12100ed8df4537357d2ac0ad21f94a3a4099dd068d277f74d"
+      "github_url": "https://github.com/carlosmr-dev/members-only-shortcodes",
+      "commit": "c3e5eb89f80c6f0792b1624fc75016e26a985b9f",
+      "zip_sha256": "19e02ffa480627b453f475f2eb3b2128cc5899d5340057cdfd4f38b4ae52e388"
     },
     {
-      "name": "CMR Modal Login",
-      "slug": "cmr-modal-login",
+      "name": "Simple Login Modal",
+      "slug": "simple-login-modal",
       "version": "1.0.0",
-      "github_url": "https://github.com/carlosmr-dev/cmr-modal-login",
-      "commit": "aa4003685de4e085a7a52d4b1ad0aba4db8eba19",
-      "zip_sha256": "3ecd68933679a5465e20821c45b1049ce079c24a671deb1468432000863775b0"
+      "github_url": "https://github.com/carlosmr-dev/simple-login-modal",
+      "commit": "69ad288a03b8fcfd4ce778b23b596d932f3a901c",
+      "zip_sha256": "27f6d9aaeb46fb6f9c35ffcd45ac448baf18c81485ded04ea75926ab1263059c"
     },
     {
-      "name": "CMR Page Snippets",
-      "slug": "cmr-page-snippets",
+      "name": "Page Script Inserter",
+      "slug": "page-script-inserter",
       "version": "1.0.0",
-      "github_url": "https://github.com/carlosmr-dev/cmr-page-snippets",
-      "commit": "fe00079e25fbcf5e1219fb278819a56251b95aaa",
-      "zip_sha256": "bc23d3b702e1c71933b065b38775ec5a2003a75888771dee602f09d74d5042fc"
+      "github_url": "https://github.com/carlosmr-dev/page-script-inserter",
+      "commit": "53bf2cc5fc7cf2bc89249f376ef29932a7449982",
+      "zip_sha256": "e350bbfd6d3f3770551960dda64d203a2756baf8d5c0b49d91327a912a378352"
     },
     {
-      "name": "CMR Portfolio",
-      "slug": "cmr-project",
+      "name": "Simple Project Portfolio",
+      "slug": "simple-project-portfolio",
       "version": "1.0.0",
-      "github_url": "https://github.com/carlosmr-dev/cmr-project",
-      "commit": "ed4768035c7c7b2b97c49874f049dbf6dbeed5ee",
-      "zip_sha256": "95cfca79b421ca678d465ec0da436fcefee2dd0028224fab56d6187d73ae4a9d"
+      "github_url": "https://github.com/carlosmr-dev/simple-project-portfolio",
+      "commit": "91dccd55d072e2f17ba90d5ae176a4e4e15dfca0",
+      "zip_sha256": "2223947793c312edece41016897451bbb5d2267bf73da531ec440c1b499fa2ec"
     },
     {
-      "name": "CMR Type & Icons",
-      "slug": "cmr-type-icons",
+      "name": "Font & Icon Loader",
+      "slug": "font-icon-loader",
       "version": "1.0.0",
-      "github_url": "https://github.com/carlosmr-dev/cmr-type-icons",
-      "commit": "959d1676491ba53a3b887a84f1484d6b6b255f16",
-      "zip_sha256": "7438918a2e2ec3f24be1399f9ad7111d5d9c99a38fac035d5e0f58f43e1aa258"
+      "github_url": "https://github.com/carlosmr-dev/font-icon-loader",
+      "commit": "60d6852320563ac06bf91af69b9ef612e1af9c6f",
+      "zip_sha256": "be8c6d42b460a8288622a028e4ebc2e46343f91a5ae4dd19b81d374f6ae3f89d"
     }
   ]
 }

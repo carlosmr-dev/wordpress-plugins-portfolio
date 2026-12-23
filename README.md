@@ -4,33 +4,33 @@ Catálogo de recuperación y mantenimiento de los plugins de [carlosmr96](https:
 
 Código: un repositorio independiente por plugin. Este repositorio contiene el inventario, las métricas y el procedimiento común. Las carpetas hermanas de plugins no se incluyen en este repositorio.
 
-## CMR Free · 23 de diciembre de 2026
+## Plugins gratuitos · 23 de diciembre de 2026
 
 La colección reúne 32 plugins en repositorios públicos independientes. Los nueve con ficha en WordPress.org se registran en [plugins.json](plugins.json), los diez borradores anteriores en [new-plugins](new-plugins/README.md) y las trece candidatas 1.0.0 en este apartado.
 
 | Plugin | Función | Código revisado |
 | --- | --- | --- |
-| [CMR Course Catalog](https://github.com/carlosmr-dev/cmr-course) | Catálogo de cursos con temario e inscripción | [8f696444](https://github.com/carlosmr-dev/cmr-course/commit/8f696444b1274770ad9a47dbc4e5a21af3745b50) |
-| [CMR Dual CSS](https://github.com/carlosmr-dev/cmr-dual-css) | CSS independiente para web y administración | [a57cd82d](https://github.com/carlosmr-dev/cmr-dual-css/commit/a57cd82d09ef849c1286e2bff6b3924780189944) |
-| [CMR Podcast](https://github.com/carlosmr-dev/cmr-episode) | Importación de episodios RSS y reproductor | [3017ea8f](https://github.com/carlosmr-dev/cmr-episode/commit/3017ea8fbc66f34eeeb8ca6931fe2ee32d4732d3) |
-| [CMR Events Calendar](https://github.com/carlosmr-dev/cmr-event) | Agenda y calendario mensual de eventos | [738968a4](https://github.com/carlosmr-dev/cmr-event/commit/738968a424a2dbc4982288b09fb1646e49fe9837) |
-| [CMR FAQ](https://github.com/carlosmr-dev/cmr-faq) | Preguntas frecuentes agrupadas | [52e680b4](https://github.com/carlosmr-dev/cmr-faq/commit/52e680b4a24e99441a05d3b2a1ab2fe4b83f7296) |
-| [CMR Legal Fields](https://github.com/carlosmr-dev/cmr-legal-fields) | Datos del titular reutilizables con shortcodes | [70bcb3dc](https://github.com/carlosmr-dev/cmr-legal-fields/commit/70bcb3dc9edcab68eb783f3829648cbedcc16175) |
-| [CMR Academy](https://github.com/carlosmr-dev/cmr-lesson) | Lecciones con seguimiento del progreso | [77fc6a7b](https://github.com/carlosmr-dev/cmr-lesson/commit/77fc6a7b8352e2211e7181e15c9c18656d337012) |
-| [CMR Directory](https://github.com/carlosmr-dev/cmr-listing) | Directorio filtrable por categoría y localidad | [bdeff7f4](https://github.com/carlosmr-dev/cmr-listing/commit/bdeff7f41e519f74b25e76e180e562b86e00125a) |
-| [CMR Members Content](https://github.com/carlosmr-dev/cmr-members) | Contenido para miembros por rol | [d6f5c962](https://github.com/carlosmr-dev/cmr-members/commit/d6f5c962797a3265f2052561bb1911466c1a3113) |
-| [CMR Modal Login](https://github.com/carlosmr-dev/cmr-modal-login) | Acceso en ventana modal | [aa400368](https://github.com/carlosmr-dev/cmr-modal-login/commit/aa4003685de4e085a7a52d4b1ad0aba4db8eba19) |
-| [CMR Page Snippets](https://github.com/carlosmr-dev/cmr-page-snippets) | Fragmentos en cabecera y pie por página | [fe00079e](https://github.com/carlosmr-dev/cmr-page-snippets/commit/fe00079e25fbcf5e1219fb278819a56251b95aaa) |
-| [CMR Portfolio](https://github.com/carlosmr-dev/cmr-project) | Portfolio de proyectos y resultados | [ed476803](https://github.com/carlosmr-dev/cmr-project/commit/ed4768035c7c7b2b97c49874f049dbf6dbeed5ee) |
-| [CMR Type & Icons](https://github.com/carlosmr-dev/cmr-type-icons) | Tipografías e iconos con versión seleccionable | [959d1676](https://github.com/carlosmr-dev/cmr-type-icons/commit/959d1676491ba53a3b887a84f1484d6b6b255f16) |
+| [Simple Course Catalog](https://github.com/carlosmr-dev/simple-course-catalog) | Catálogo de cursos con temario e inscripción | [24ce1125](https://github.com/carlosmr-dev/simple-course-catalog/commit/24ce11259a5486628e86a023f1f590bc68209446) |
+| [Frontend & Backend CSS](https://github.com/carlosmr-dev/frontend-backend-css) | CSS independiente para web y administración | [f4c28e8b](https://github.com/carlosmr-dev/frontend-backend-css/commit/f4c28e8b5b058a0a58aaa71d4952fcf01ccbd8f3) |
+| [Simple Podcast Importer](https://github.com/carlosmr-dev/simple-podcast-importer) | Importación de episodios RSS y reproductor | [eb889df3](https://github.com/carlosmr-dev/simple-podcast-importer/commit/eb889df362deb3d03bf883af017fcd1e75761f27) |
+| [Basic Event Calendar](https://github.com/carlosmr-dev/basic-event-calendar) | Agenda y calendario mensual de eventos | [c04a3b18](https://github.com/carlosmr-dev/basic-event-calendar/commit/c04a3b18be27c8481fd7426cc2ad542cce2c363d) |
+| [Simple FAQ Accordion](https://github.com/carlosmr-dev/simple-faq-accordion) | Preguntas frecuentes agrupadas | [87c4e47e](https://github.com/carlosmr-dev/simple-faq-accordion/commit/87c4e47e2f04e5dc7bf94598a710698b2c25b82e) |
+| [Legal Text Fields](https://github.com/carlosmr-dev/legal-text-fields) | Datos del titular reutilizables con shortcodes | [6c4310c3](https://github.com/carlosmr-dev/legal-text-fields/commit/6c4310c3a90a2a7ccbe9421e3ab482437153ad4e) |
+| [Lesson Progress Tracker](https://github.com/carlosmr-dev/lesson-progress-tracker) | Lecciones con seguimiento del progreso | [e227ffcf](https://github.com/carlosmr-dev/lesson-progress-tracker/commit/e227ffcfaffef6707b8fe062cff6ef79a1a08447) |
+| [Simple Local Directory](https://github.com/carlosmr-dev/simple-local-directory) | Directorio filtrable por categoría y localidad | [89d85b05](https://github.com/carlosmr-dev/simple-local-directory/commit/89d85b0589bfb727423266e0df47af0204ff3dd8) |
+| [Members Only Shortcodes](https://github.com/carlosmr-dev/members-only-shortcodes) | Contenido para miembros por rol | [c3e5eb89](https://github.com/carlosmr-dev/members-only-shortcodes/commit/c3e5eb89f80c6f0792b1624fc75016e26a985b9f) |
+| [Simple Login Modal](https://github.com/carlosmr-dev/simple-login-modal) | Acceso en ventana modal | [69ad288a](https://github.com/carlosmr-dev/simple-login-modal/commit/69ad288a03b8fcfd4ce778b23b596d932f3a901c) |
+| [Page Script Inserter](https://github.com/carlosmr-dev/page-script-inserter) | Fragmentos en cabecera y pie por página | [53bf2cc5](https://github.com/carlosmr-dev/page-script-inserter/commit/53bf2cc5fc7cf2bc89249f376ef29932a7449982) |
+| [Simple Project Portfolio](https://github.com/carlosmr-dev/simple-project-portfolio) | Portfolio de proyectos y resultados | [91dccd55](https://github.com/carlosmr-dev/simple-project-portfolio/commit/91dccd55d072e2f17ba90d5ae176a4e4e15dfca0) |
+| [Font & Icon Loader](https://github.com/carlosmr-dev/font-icon-loader) | Tipografías e iconos con versión seleccionable | [60d68523](https://github.com/carlosmr-dev/font-icon-loader/commit/60d6852320563ac06bf91af69b9ef612e1af9c6f) |
 
-[Inventario CMR Free y huellas SHA-256 de los ZIP de entrega](cmr-free/inventory.json). Los enlaces apuntan a GitHub. La publicación en WordPress.org requiere una revisión independiente para cada plugin.
+[Inventario de plugins gratuitos y huellas SHA-256 de los ZIP de entrega](cmr-free/inventory.json). Los enlaces apuntan a GitHub. La publicación en WordPress.org requiere una revisión independiente para cada plugin.
 
-### Validación de CMR Free
+### Validación de plugins gratuitos
 
-Se probaron los ZIP individuales y la activación conjunta. Las 46 comprobaciones funcionales pasaron en cinco entornos con WordPress 6.0, 6.9.4 y 7.2 y PHP 7.4 o 8.2. Plugin Check 2.2.0 registró cero errores y 54 avisos entre los trece paquetes. Los avisos se refieren a filtros de lectura, carga de traducciones locales, consultas y una constante de caché.
+Con los nombres definitivos se probó cada ZIP por separado y se repitieron las 46 comprobaciones conjuntas en WordPress 7.2 con PHP 7.4 y 8.2. Se conservan los shortcodes y los datos de las versiones anteriores. Plugin Check 2.2.0 registró cero errores y 54 avisos entre los trece paquetes. Los avisos se refieren a filtros de lectura, carga de traducciones locales, consultas y una constante de caché.
 
-En Chrome se probó la interfaz a 375 y 1440 píxeles. En el recorrido con doble factor se completó el acceso y se observó una excepción de transición en la pantalla de inicio de sesión que también se reprodujo sin CMR. No se declara compatibilidad completa con multisitio.
+Antes del cambio de nombres, en Chrome se probó la interfaz a 375 y 1440 píxeles. En el recorrido con doble factor se completó el acceso y se observó una excepción de transición en la pantalla de inicio de sesión que también se reprodujo sin estos plugins. No se declara compatibilidad completa con multisitio.
 
 ## Mantenimiento
 
