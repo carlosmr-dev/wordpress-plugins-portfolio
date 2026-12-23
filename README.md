@@ -6,7 +6,7 @@ Código: un repositorio independiente por plugin. Este repositorio contiene el i
 
 ## CMR Free · 23 de diciembre de 2026
 
-La colección reúne 32 proyectos, de los que 29 tienen repositorio público. Los nueve con ficha en WordPress.org se registran en [plugins.json](plugins.json), los diez borradores anteriores en [new-plugins](new-plugins/README.md) y las trece candidatas 1.0.0 en este apartado.
+La colección reúne 32 plugins en repositorios públicos independientes. Los nueve con ficha en WordPress.org se registran en [plugins.json](plugins.json), los diez borradores anteriores en [new-plugins](new-plugins/README.md) y las trece candidatas 1.0.0 en este apartado.
 
 | Plugin | Función | Código revisado |
 | --- | --- | --- |
@@ -20,9 +20,9 @@ La colección reúne 32 proyectos, de los que 29 tienen repositorio público. Lo
 | [CMR Directory](https://github.com/carlosmr-dev/cmr-listing) | Directorio filtrable por categoría y localidad | [bdeff7f4](https://github.com/carlosmr-dev/cmr-listing/commit/bdeff7f41e519f74b25e76e180e562b86e00125a) |
 | [CMR Members Content](https://github.com/carlosmr-dev/cmr-members) | Contenido para miembros por rol | [d6f5c962](https://github.com/carlosmr-dev/cmr-members/commit/d6f5c962797a3265f2052561bb1911466c1a3113) |
 | [CMR Modal Login](https://github.com/carlosmr-dev/cmr-modal-login) | Acceso en ventana modal | [aa400368](https://github.com/carlosmr-dev/cmr-modal-login/commit/aa4003685de4e085a7a52d4b1ad0aba4db8eba19) |
-| CMR Page Snippets | Fragmentos en cabecera y pie por página | Pendiente de publicación |
-| CMR Portfolio | Portfolio de proyectos y resultados | Pendiente de publicación |
-| CMR Type & Icons | Tipografías e iconos con versión seleccionable | Pendiente de publicación |
+| [CMR Page Snippets](https://github.com/carlosmr-dev/cmr-page-snippets) | Fragmentos en cabecera y pie por página | [fe00079e](https://github.com/carlosmr-dev/cmr-page-snippets/commit/fe00079e25fbcf5e1219fb278819a56251b95aaa) |
+| [CMR Portfolio](https://github.com/carlosmr-dev/cmr-project) | Portfolio de proyectos y resultados | [ed476803](https://github.com/carlosmr-dev/cmr-project/commit/ed4768035c7c7b2b97c49874f049dbf6dbeed5ee) |
+| [CMR Type & Icons](https://github.com/carlosmr-dev/cmr-type-icons) | Tipografías e iconos con versión seleccionable | [959d1676](https://github.com/carlosmr-dev/cmr-type-icons/commit/959d1676491ba53a3b887a84f1484d6b6b255f16) |
 
 [Inventario CMR Free y huellas SHA-256 de los ZIP de entrega](cmr-free/inventory.json). Los enlaces apuntan a GitHub. La publicación en WordPress.org requiere una revisión independiente para cada plugin.
 

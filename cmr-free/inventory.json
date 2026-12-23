@@ -81,6 +81,30 @@
       "github_url": "https://github.com/carlosmr-dev/cmr-modal-login",
       "commit": "aa4003685de4e085a7a52d4b1ad0aba4db8eba19",
       "zip_sha256": "3ecd68933679a5465e20821c45b1049ce079c24a671deb1468432000863775b0"
+    },
+    {
+      "name": "CMR Page Snippets",
+      "slug": "cmr-page-snippets",
+      "version": "1.0.0",
+      "github_url": "https://github.com/carlosmr-dev/cmr-page-snippets",
+      "commit": "fe00079e25fbcf5e1219fb278819a56251b95aaa",
+      "zip_sha256": "bc23d3b702e1c71933b065b38775ec5a2003a75888771dee602f09d74d5042fc"
+    },
+    {
+      "name": "CMR Portfolio",
+      "slug": "cmr-project",
+      "version": "1.0.0",
+      "github_url": "https://github.com/carlosmr-dev/cmr-project",
+      "commit": "ed4768035c7c7b2b97c49874f049dbf6dbeed5ee",
+      "zip_sha256": "95cfca79b421ca678d465ec0da436fcefee2dd0028224fab56d6187d73ae4a9d"
+    },
+    {
+      "name": "CMR Type & Icons",
+      "slug": "cmr-type-icons",
+      "version": "1.0.0",
+      "github_url": "https://github.com/carlosmr-dev/cmr-type-icons",
+      "commit": "959d1676491ba53a3b887a84f1484d6b6b255f16",
+      "zip_sha256": "7438918a2e2ec3f24be1399f9ad7111d5d9c99a38fac035d5e0f58f43e1aa258"
     }
   ]
 }
