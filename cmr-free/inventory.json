@@ -1,0 +1,86 @@
+{
+  "checked_on": "2026-12-23",
+  "source": "Public GitHub main branches and local release ZIPs",
+  "plugins": [
+    {
+      "name": "CMR Course Catalog",
+      "slug": "cmr-course",
+      "version": "1.0.0",
+      "github_url": "https://github.com/carlosmr-dev/cmr-course",
+      "commit": "8f696444b1274770ad9a47dbc4e5a21af3745b50",
+      "zip_sha256": "b022da3be374abda3399c2b32ab0534fe87fe31f55c68630978f78f76da937c7"
+    },
+    {
+      "name": "CMR Dual CSS",
+      "slug": "cmr-dual-css",
+      "version": "1.0.0",
+      "github_url": "https://github.com/carlosmr-dev/cmr-dual-css",
+      "commit": "a57cd82d09ef849c1286e2bff6b3924780189944",
+      "zip_sha256": "0cae6591a417b29e68eabaaae1dffa0f6c511609d3814d3e5d8ff8794b31d867"
+    },
+    {
+      "name": "CMR Podcast",
+      "slug": "cmr-episode",
+      "version": "1.0.0",
+      "github_url": "https://github.com/carlosmr-dev/cmr-episode",
+      "commit": "3017ea8fbc66f34eeeb8ca6931fe2ee32d4732d3",
+      "zip_sha256": "78e8f8b818cb62547c98ce322c05e3ba88f06c5063f5e08883a2f281473bfc1b"
+    },
+    {
+      "name": "CMR Events Calendar",
+      "slug": "cmr-event",
+      "version": "1.0.0",
+      "github_url": "https://github.com/carlosmr-dev/cmr-event",
+      "commit": "738968a424a2dbc4982288b09fb1646e49fe9837",
+      "zip_sha256": "a2fe70b4d1a377c13b9b6a5045a3fc7847b11b6eebde3076ea63679e67ac42a3"
+    },
+    {
+      "name": "CMR FAQ",
+      "slug": "cmr-faq",
+      "version": "1.0.0",
+      "github_url": "https://github.com/carlosmr-dev/cmr-faq",
+      "commit": "52e680b4a24e99441a05d3b2a1ab2fe4b83f7296",
+      "zip_sha256": "7f391960eaa5cc0c6130274a05fc78b2e8eac9455ca04928017d3f0eb40f0391"
+    },
+    {
+      "name": "CMR Legal Fields",
+      "slug": "cmr-legal-fields",
+      "version": "1.0.0",
+      "github_url": "https://github.com/carlosmr-dev/cmr-legal-fields",
+      "commit": "70bcb3dc9edcab68eb783f3829648cbedcc16175",
+      "zip_sha256": "f822ce6f749679b92d593d5628f127bd1a6aa6ccacd97472679dbd17d5a7d3bc"
+    },
+    {
+      "name": "CMR Academy",
+      "slug": "cmr-lesson",
+      "version": "1.0.0",
+      "github_url": "https://github.com/carlosmr-dev/cmr-lesson",
+      "commit": "77fc6a7b8352e2211e7181e15c9c18656d337012",
+      "zip_sha256": "2b896655f8715b854c50e1305f224ead2c12160d5bf629263ebec1449c6c5faf"
+    },
+    {
+      "name": "CMR Directory",
+      "slug": "cmr-listing",
+      "version": "1.0.0",
+      "github_url": "https://github.com/carlosmr-dev/cmr-listing",
+      "commit": "bdeff7f41e519f74b25e76e180e562b86e00125a",
+      "zip_sha256": "c810fb00675925e7d0f2970daf2b8e6bb87f94a65be9614c89cacbd2a97913d9"
+    },
+    {
+      "name": "CMR Members Content",
+      "slug": "cmr-members",
+      "version": "1.0.0",
+      "github_url": "https://github.com/carlosmr-dev/cmr-members",
+      "commit": "d6f5c962797a3265f2052561bb1911466c1a3113",
+      "zip_sha256": "853ddd96cb4a8fa12100ed8df4537357d2ac0ad21f94a3a4099dd068d277f74d"
+    },
+    {
+      "name": "CMR Modal Login",
+      "slug": "cmr-modal-login",
+      "version": "1.0.0",
+      "github_url": "https://github.com/carlosmr-dev/cmr-modal-login",
+      "commit": "aa4003685de4e085a7a52d4b1ad0aba4db8eba19",
+      "zip_sha256": "3ecd68933679a5465e20821c45b1049ce079c24a671deb1468432000863775b0"
+    }
+  ]
+}

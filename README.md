@@ -4,9 +4,37 @@ Catálogo de recuperación y mantenimiento de los plugins de [carlosmr96](https:
 
 Código: un repositorio independiente por plugin. Este repositorio contiene el inventario, las métricas y el procedimiento común. Las carpetas hermanas de plugins no se incluyen en este repositorio.
 
+## CMR Free · 23 de diciembre de 2026
+
+La colección reúne 32 proyectos, de los que 29 tienen repositorio público. Los nueve con ficha en WordPress.org se registran en [plugins.json](plugins.json), los diez borradores anteriores en [new-plugins](new-plugins/README.md) y las trece candidatas 1.0.0 en este apartado.
+
+| Plugin | Función | Código revisado |
+| --- | --- | --- |
+| [CMR Course Catalog](https://github.com/carlosmr-dev/cmr-course) | Catálogo de cursos con temario e inscripción | [8f696444](https://github.com/carlosmr-dev/cmr-course/commit/8f696444b1274770ad9a47dbc4e5a21af3745b50) |
+| [CMR Dual CSS](https://github.com/carlosmr-dev/cmr-dual-css) | CSS independiente para web y administración | [a57cd82d](https://github.com/carlosmr-dev/cmr-dual-css/commit/a57cd82d09ef849c1286e2bff6b3924780189944) |
+| [CMR Podcast](https://github.com/carlosmr-dev/cmr-episode) | Importación de episodios RSS y reproductor | [3017ea8f](https://github.com/carlosmr-dev/cmr-episode/commit/3017ea8fbc66f34eeeb8ca6931fe2ee32d4732d3) |
+| [CMR Events Calendar](https://github.com/carlosmr-dev/cmr-event) | Agenda y calendario mensual de eventos | [738968a4](https://github.com/carlosmr-dev/cmr-event/commit/738968a424a2dbc4982288b09fb1646e49fe9837) |
+| [CMR FAQ](https://github.com/carlosmr-dev/cmr-faq) | Preguntas frecuentes agrupadas | [52e680b4](https://github.com/carlosmr-dev/cmr-faq/commit/52e680b4a24e99441a05d3b2a1ab2fe4b83f7296) |
+| [CMR Legal Fields](https://github.com/carlosmr-dev/cmr-legal-fields) | Datos del titular reutilizables con shortcodes | [70bcb3dc](https://github.com/carlosmr-dev/cmr-legal-fields/commit/70bcb3dc9edcab68eb783f3829648cbedcc16175) |
+| [CMR Academy](https://github.com/carlosmr-dev/cmr-lesson) | Lecciones con seguimiento del progreso | [77fc6a7b](https://github.com/carlosmr-dev/cmr-lesson/commit/77fc6a7b8352e2211e7181e15c9c18656d337012) |
+| [CMR Directory](https://github.com/carlosmr-dev/cmr-listing) | Directorio filtrable por categoría y localidad | [bdeff7f4](https://github.com/carlosmr-dev/cmr-listing/commit/bdeff7f41e519f74b25e76e180e562b86e00125a) |
+| [CMR Members Content](https://github.com/carlosmr-dev/cmr-members) | Contenido para miembros por rol | [d6f5c962](https://github.com/carlosmr-dev/cmr-members/commit/d6f5c962797a3265f2052561bb1911466c1a3113) |
+| [CMR Modal Login](https://github.com/carlosmr-dev/cmr-modal-login) | Acceso en ventana modal | [aa400368](https://github.com/carlosmr-dev/cmr-modal-login/commit/aa4003685de4e085a7a52d4b1ad0aba4db8eba19) |
+| CMR Page Snippets | Fragmentos en cabecera y pie por página | Pendiente de publicación |
+| CMR Portfolio | Portfolio de proyectos y resultados | Pendiente de publicación |
+| CMR Type & Icons | Tipografías e iconos con versión seleccionable | Pendiente de publicación |
+
+[Inventario CMR Free y huellas SHA-256 de los ZIP de entrega](cmr-free/inventory.json). Los enlaces apuntan a GitHub. La publicación en WordPress.org requiere una revisión independiente para cada plugin.
+
+### Validación de CMR Free
+
+Se probaron los ZIP individuales y la activación conjunta. Las 46 comprobaciones funcionales pasaron en cinco entornos con WordPress 6.0, 6.9.4 y 7.2 y PHP 7.4 o 8.2. Plugin Check 2.2.0 registró cero errores y 54 avisos entre los trece paquetes. Los avisos se refieren a filtros de lectura, carga de traducciones locales, consultas y una constante de caché.
+
+En Chrome se probó la interfaz a 375 y 1440 píxeles. En el recorrido con doble factor se completó el acceso y se observó una excepción de transición en la pantalla de inicio de sesión que también se reprodujo sin CMR. No se declara compatibilidad completa con multisitio.
+
 ## Mantenimiento
 
-Los nueve plugins publicados integran en `main` el mantenimiento de [las versiones estables](maintenance/release-manifest.json). El manifiesto conserva los commits originales de entrega. Los otros diez plugins siguen en desarrollo.
+Los nueve plugins publicados integran en `main` el mantenimiento de [las versiones estables](maintenance/release-manifest.json). El manifiesto conserva los commits originales de entrega. Los diez borradores de la primera ampliación siguen en desarrollo.
 
 ## Estado inicial · 17 diciembre 2026
 
